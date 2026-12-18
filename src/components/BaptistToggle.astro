@@ -1,0 +1,27 @@
+---
+// Switches the whole site between a Reformed Baptist (Calvinist, TULIP, 1689) and a
+// Non-Reformed Baptist (IFB / free-will / OSAS) opponent. State lives on <html data-baptist>.
+---
+<div class="bap-toggle" role="group" aria-label="Which kind of Baptist are you talking to?">
+  <div class="lbl">You are talking to a…</div>
+  <div class="seg">
+    <button type="button" data-mode="rb" aria-pressed="false">Reformed Baptist</button>
+    <button type="button" data-mode="nr" aria-pressed="true">Non-Reformed Baptist</button>
+  </div>
+  <p class="desc for-rb">Calvinist. Holds to TULIP and the 1689 Confession. Agrees that salvation is all of grace; disagrees on baptism, the Supper, the extent of the atonement, and falling away.</p>
+  <p class="desc for-nr">Free-will or "decisional" Baptist (IFB, SBC, independent). Agrees that Christ died for all; disagrees on baptism, the Supper, absolution, and "once saved, always saved."</p>
+</div>
+
+<script>
+  const root = document.documentElement;
+  const btns = [...document.querySelectorAll<HTMLButtonElement>('.bap-toggle button[data-mode]')];
+  const sync = () => btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === (root.dataset.baptist === 'rb' ? 'rb' : 'nr'))));
+  btns.forEach((b) =>
+    b.addEventListener('click', () => {
+      root.dataset.baptist = b.dataset.mode;
+      try { localStorage.setItem('bdp-baptist', b.dataset.mode!); } catch {}
+      sync();
+    }),
+  );
+  sync();
+</script>

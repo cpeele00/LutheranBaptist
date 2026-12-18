@@ -112,7 +112,62 @@
   .dir .pill { @apply px-3.5 py-2 rounded-[10px] bg-paper text-center; border: 1px solid var(--line); }
   .dir .arr { @apply flex-1 text-center text-[26px] -tracking-[2px]; }
   .bap .arr { color: var(--red); } .scr .arr { color: var(--green); }
-  .dir ul { @apply mt-2 mb-0 pl-5 text-[15px]; }
+  .dir ul { @apply mt-2 mb-0 pl-5 text-[15px]; list-style: disc; }
+
+  /* module 2+ additions from the original handouts */
+  .dir .navy { border-color: var(--navy); background: color-mix(in srgb, var(--navy) 7%, var(--paper)); }
+  .dir .gld { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 9%, var(--paper)); }
+  .navy .arr { color: var(--navy); } .gld .arr { color: var(--gold); }
+  .thread { @apply grid gap-2.5; grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr)); }
+  .thread > * { min-width: 0; }
+  .th { @apply bg-paper border border-line rounded-xl text-[14.5px] leading-[1.45]; padding: 11px 13px; border-top: 5px solid var(--gold); }
+  .th .ref { @apply font-sans font-extrabold text-xs tracking-[.05em] uppercase; color: var(--gold); }
+  .th h4 { @apply font-sans text-base; margin: 3px 0 5px; }
+  .th.gap { border: 2px dashed var(--red); border-top: 5px solid var(--red); background: color-mix(in srgb, var(--red) 7%, var(--paper)); }
+  .th.gap .ref { color: var(--red); }
+  .fcard3 { border-top: 5px solid var(--navy); }
+  .fcard3 h4 { @apply font-sans text-base; margin: 0 0 5px; color: var(--navy); }
+  .note { @apply rounded-r-xl; border-left: 5px solid var(--red); background: color-mix(in srgb, var(--red) 7%, var(--paper)); padding: 11px 15px; margin-top: 14px; }
+
+  /* Baptist-type toggle (Reformed / Non-Reformed) */
+  .for-nr, .for-rb { /* shown/hidden by html[data-baptist] below */ }
+  html[data-baptist="rb"] .for-nr, html:not([data-baptist="rb"]) .for-rb { display: none !important; }
+  .bap-toggle { @apply font-sans mt-5; }
+  .bap-toggle .lbl { @apply text-xs tracking-[.12em] uppercase opacity-80 mb-1.5; }
+  .bap-toggle .seg { @apply inline-flex max-w-full rounded-full p-[3px]; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.4); }
+  .bap-toggle .seg button {
+    @apply rounded-full border-0 px-4 py-2 min-h-10 text-[13px] bg-transparent text-white whitespace-normal leading-tight;
+  }
+  .bap-toggle .seg button:hover { background: rgba(255,255,255,.14); border-color: transparent; }
+  html[data-baptist="rb"] .bap-toggle button[data-mode="rb"],
+  html:not([data-baptist="rb"]) .bap-toggle button[data-mode="nr"] { background: #fff; color: #17294a; }
+  .bap-toggle .desc { @apply text-[13px] mt-2 max-w-[760px] opacity-90 m-0; }
+  @media (max-width: 560px) {
+    .bap-toggle .seg { display: flex; }
+    .bap-toggle .seg button { @apply flex-1 px-2; }
+  }
+
+  /* Reformed Baptist playbook */
+  .rb-grid { @apply grid gap-3.5 mb-1; grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); }
+  .rb-grid > * { min-width: 0; }
+  .rb-grid ul { @apply m-0 pl-5 text-[15px]; list-style: disc; }
+  .rb-grid li { @apply my-1; }
+  .rb-h3 { @apply font-sans text-navy; margin: 26px 0 10px; }
+  .tulip { @apply grid gap-2.5; }
+  .tulip .row { @apply bg-paper border border-line rounded-xl; display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 12px 14px; border-left: 6px solid var(--gold); }
+  .tulip .row.agree { border-left-color: var(--green); } .tulip .row.mostly, .tulip .row.partly { border-left-color: var(--gold); } .tulip .row.disagree { border-left-color: var(--red); }
+  .tulip .ltr { @apply font-sans font-extrabold text-[34px] leading-none text-navy text-center; }
+  .tulip h4 { @apply font-sans text-base m-0 mb-1 flex flex-wrap gap-2 items-center; }
+  .tulip p { @apply m-0 text-[15px]; }
+  .tulip .lab { @apply font-sans font-extrabold text-[11px] tracking-[.08em] uppercase text-muted; }
+  .rb-banner { @apply rounded-r-xl text-sm mb-4; border-left: 5px solid var(--gold); background: color-mix(in srgb, var(--gold) 10%, var(--paper)); padding: 10px 14px; }
+  .cmp { @apply grid gap-3.5; grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); }
+  .cmp > * { min-width: 0; }
+  .cmp .card { border-top: 5px solid var(--line); }
+  html[data-baptist="rb"] .cmp .c-rb, html:not([data-baptist="rb"]) .cmp .c-nr { border-top-color: var(--gold); outline: 2px solid var(--gold); outline-offset: -2px; }
+  .cmp h3 { @apply font-sans text-lg text-navy m-0 mb-1; }
+  .cmp ul { @apply m-0 pl-5 text-[15px]; list-style: disc; }
+  .cmp li { @apply my-1; }
 
   /* verbs */
   .verb { @apply bg-paper border border-line rounded-[14px] px-[15px] py-[13px]; border-top: 5px solid var(--green); }
@@ -204,7 +259,7 @@
 }
 
 @media print {
-  nav, .filters, .ctl, .fc, .pager, .sitebar { display: none; }
+  nav, .filters, .ctl, .fc, .pager, .sitebar, .bap-toggle { display: none; }
   details .body { display: block; }
   body { background: #fff; }
 }

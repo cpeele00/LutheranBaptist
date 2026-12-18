@@ -1,0 +1,15 @@
+---
+import { tulip } from '../data/reformed';
+---
+<div class="tulip">
+  {tulip.map((t) => (
+    <div class={`row ${t.verdict}`}>
+      <div class="ltr">{t.l}</div>
+      <div>
+        <h4>{t.name} <span class:list={['tag', t.verdict === 'agree' ? 't-green' : t.verdict === 'disagree' ? 't-red' : 't-gold']}>{t.tag}</span></h4>
+        <p><span class="lab">He says</span> <Fragment set:html={t.he} /></p>
+        <p class="mt-1.5"><span class="lab">We say</span> <Fragment set:html={t.we} /></p>
+      </div>
+    </div>
+  ))}
+</div>

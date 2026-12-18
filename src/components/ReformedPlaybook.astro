@@ -1,0 +1,56 @@
+---
+import { rb } from '../data/reformed';
+import TulipMap from './TulipMap.astro';
+interface Props { n: number }
+const { n } = Astro.props;
+const d = rb[n];
+---
+<section id="reformed" class="for-rb">
+  <div class="wrap">
+    <h2>Reformed Baptist Playbook</h2>
+    <p class="sub" set:html={d.shift} />
+    <div class="rb-banner sans">The sections after this one were written for a Non-Reformed Baptist. The verses still apply, but his replies change. Start with the playbook here.</div>
+
+    <div class="rb-grid">
+      <div class="card"><b class="sans text-navy">What he actually holds</b><ul>{d.holds.map((x) => <li set:html={x} />)}</ul></div>
+      <div class="card"><b class="sans text-navy">Agree with him first</b><ul>{d.agree.map((x) => <li set:html={x} />)}</ul></div>
+    </div>
+
+    {n === 5 && (
+      <>
+        <h3 class="rb-h3">TULIP, Letter by Letter</h3>
+        <p class="sub" style="margin-top:-4px">Don't argue all five. Use the first two for common ground, and press <b>L</b> and <b>P</b>.</p>
+        <TulipMap />
+      </>
+    )}
+
+    <h3 class="rb-h3">Where to Press</h3>
+    <div class="steps">
+      {d.press.map((p) => <div class="step"><div><b>{p.t}</b> <Fragment set:html={p.d} /></div></div>)}
+    </div>
+
+    <h3 class="rb-h3">His Likely Objections, Reformed Edition</h3>
+    <div>
+      {d.objections.map((o) => (
+        <details>
+          <summary><span class="tag t-red">He says</span><span set:html={o[0]} /></summary>
+          <div class="body"><div class="box a" style="margin-top:12px"><h5>You say</h5><p set:html={o[1]} /></div></div>
+        </details>
+      ))}
+    </div>
+
+    <h3 class="rb-h3">Questions to Ask a Reformed Baptist</h3>
+    {d.questions.map((x) => (
+      <div class="q">
+        <div>
+          <div class="qt" set:html={x.q} />
+          <small><b>Why:</b> <Fragment set:html={x.why} /></small>
+          <small><b>Likely answer:</b> <Fragment set:html={x.exp} /></small>
+          <small><b>Follow up:</b> <Fragment set:html={x.fol} /></small>
+        </div>
+      </div>
+    ))}
+
+    <div class="card mt-4 text-sm text-muted"><b class="sans">Sources for this playbook (verify before quoting):</b> <Fragment set:html={d.sources} /></div>
+  </div>
+</section>

@@ -4,7 +4,7 @@ interface Props { title: string; description?: string }
 const { title, description = 'Conversational debate prep for a confessional Lutheran: Baptism, Infant Baptism, the Lord\'s Supper, Absolution and Apostasy.' } = Astro.props;
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-baptist="nr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,6 +12,9 @@ const { title, description = 'Conversational debate prep for a confessional Luth
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✝</text></svg>" />
     <title>{title}</title>
+    <script is:inline>
+      try { document.documentElement.dataset.baptist = localStorage.getItem('bdp-baptist') === 'rb' ? 'rb' : 'nr'; } catch (e) {}
+    </script>
   </head>
   <body>
     <div class="sitebar sans bg-[#0f1c33] text-white text-[13px]">

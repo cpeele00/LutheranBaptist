@@ -1,14 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
 import { modules } from '../data/modules';
+import BaptistToggle from '../components/BaptistToggle.astro';
+import TulipMap from '../components/TulipMap.astro';
 const base = import.meta.env.BASE_URL;
 ---
 <Base title="Debate Prep · Confessional Lutheran ⇄ Independent Baptist">
   <header class="hero">
     <div class="wrap">
       <div class="kicker sans">Conversational Debate Prep</div>
-      <h1>Confessional Lutheran ⇄ Independent Fundamental Baptist</h1>
+      <h1><span class="for-nr">Confessional Lutheran ⇄ Non-Reformed Baptist</span><span class="for-rb">Confessional Lutheran ⇄ Reformed Baptist</span></h1>
       <p>Five modules for a calm, systematic conversation about the means of grace. The strategy throughout: put the burden on him. Where does Scripture say it? Then read what it does say, one verse at a time.</p>
+      <BaptistToggle />
       <div class="mt-5 flex flex-wrap gap-2.5 sans">
         <a href={`${base}modules/baptism/`} class="btn !bg-white !text-[#17294a] !border-white no-underline inline-flex items-center">Start with Module 1</a>
         <a href={`${base}cheat-sheet/`} class="btn !bg-transparent !text-white !border-white/40 no-underline inline-flex items-center">One-page cheat sheet</a>
@@ -30,6 +33,45 @@ const base = import.meta.env.BASE_URL;
             </a>
           ))}
         </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Which Baptist Are You Talking To?</h2>
+        <p class="sub">They share a name and a view of baptism, but they argue differently. If you don't know which he is, ask the first question below. The toggle at the top changes every module to match.</p>
+        <div class="cmp">
+          <div class="card c-rb">
+            <h3>Reformed Baptist</h3>
+            <p class="m-0 mb-2 text-muted text-sm">Calvinist. Holds to the Second London (1689) Confession and TULIP.</p>
+            <ul>
+              <li>Salvation is God's choice from start to finish. Regeneration comes before faith.</li>
+              <li>Christ died for the elect only. The elect cannot fall away.</li>
+              <li>Baptism is a "sign" for professing believers. The Supper is a spiritual feeding on Christ.</li>
+              <li>Tends to be confessional, to practice church discipline, and to restrict the table.</li>
+            </ul>
+            <p class="mt-2 mb-0 text-sm"><b class="sans">Ask:</b> "Do you hold to the 1689? Do you believe Christ died for the elect only?"</p>
+          </div>
+          <div class="card c-nr">
+            <h3>Non-Reformed Baptist</h3>
+            <p class="m-0 mb-2 text-muted text-sm">Independent Fundamental, Southern Baptist, or non-denominational. Usually a free-will or "decisional" view.</p>
+            <ul>
+              <li>Salvation begins with a person's decision. Christ died for all, and grace can be resisted.</li>
+              <li>"Once saved, always saved" (OSAS) is common, from one prayer or decision.</li>
+              <li>Baptism is "an ordinance of obedience" and a public testimony. The Supper is a memorial.</li>
+              <li>Often KJV-only or KJV-preferred, and wary of anything that sounds Catholic.</li>
+            </ul>
+            <p class="mt-2 mb-0 text-sm"><b class="sans">Ask:</b> "Did you choose God, or did God choose you first?"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="for-rb">
+      <div class="wrap">
+        <h2>TULIP at a Glance</h2>
+        <p class="sub">Where a Lutheran agrees with a Calvinist, and where not. Don't argue all five. Use the common ground, then press L and P.</p>
+        <TulipMap />
       </div>
     </section>
 

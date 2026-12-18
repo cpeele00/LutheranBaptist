@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import { modules } from '../data/modules';
+import BaptistToggle from '../components/BaptistToggle.astro';
+import { rbCheat } from '../data/reformed';
 const base = import.meta.env.BASE_URL;
 
 const rules = [
@@ -37,12 +39,13 @@ const cols = [
   <header class="hero cs-hero">
     <div class="wrap">
       <div class="kicker sans">All five modules on one page</div>
-      <h1>Debate Prep Cheat Sheet: Confessional Lutheran ⇄ IFB</h1>
+      <h1><span class="for-nr">Debate Prep Cheat Sheet: Confessional Lutheran ⇄ Non-Reformed Baptist</span><span class="for-rb">Debate Prep Cheat Sheet: Confessional Lutheran ⇄ Reformed Baptist</span></h1>
       <p>KJV throughout. Verify every Confession and Father citation before quoting.</p>
       <div class="mt-5 flex flex-wrap gap-2.5 sans cs-actions">
         <a href={`${base}debate-prep-cheat-sheet.pdf`} class="btn !bg-white !text-[#17294a] !border-white no-underline inline-flex items-center">Download PDF</a>
         <button type="button" id="print" class="!bg-transparent !text-white !border-white/40">Print this page</button>
       </div>
+      <BaptistToggle />
     </div>
   </header>
 
@@ -72,6 +75,20 @@ const cols = [
               </div>
             );
           })}
+        </div>
+      </div>
+    </section>
+
+    <section class="for-rb">
+      <div class="wrap">
+        <div class="card cs-rbstrip">
+          <b class="sans cs-rbhead">If he's a Reformed Baptist (TULIP, 1689): what shifts</b>
+          <div class="cs-rbcols">
+            {rbCheat.map((r) => (
+              <div class="cs-rbcol"><b class="sans">{r.m}</b><span>{r.shift}</span><span class="cs-rbpress"><em>Press:</em> {r.press}</span></div>
+            ))}
+          </div>
+          <p class="cs-rbtulip"><b class="sans">TULIP:</b> agree on T (bound will) and mostly U (election in Christ). Disagree on L (Christ died for all: 1 John 2:2; Rom 14:15), I (grace can be resisted: Acts 7:51) and P (Luke 8:13; 1 Cor 10:12). Press L: it decides whether anyone can say "for you."</p>
         </div>
       </div>
     </section>
@@ -111,6 +128,15 @@ const cols = [
   .cs-close { background: var(--navy); color: var(--paper); display: grid; gap: 16px; grid-template-columns: 1fr; border-color: var(--navy); }
   .cs-close b { color: color-mix(in srgb, var(--gold) 55%, var(--paper)); }
   @media (min-width: 760px) { .cs-close { grid-template-columns: 1fr 1fr; } }
+  .cs-rbstrip { border-left: 5px solid var(--gold); display: grid; gap: 10px; }
+  .cs-rbhead { color: var(--navy); }
+  .cs-rbcols { display: grid; gap: 10px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .cs-rbcols { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1024px) { .cs-rbcols { grid-template-columns: repeat(5, 1fr); } }
+  .cs-rbcol { display: flex; flex-direction: column; gap: 4px; font-size: 14px; min-width: 0; }
+  .cs-rbcol b { color: var(--navy); }
+  .cs-rbpress { color: var(--muted); }
+  .cs-rbtulip { margin: 0; font-size: 14px; }
 
   @media print {
     @page { size: letter landscape; margin: .3in; }
@@ -130,6 +156,11 @@ const cols = [
     .cs-mod .box h5 { font-size: 8px; margin-bottom: 1px; }
     .cs-mod ul { padding-left: 11px; }
     .cs-mod li { margin-bottom: 1px; }
+    .bap-toggle { display: none; }
+    .cs-rbstrip { padding: 3px 6px; gap: 2px; }
+    .cs-rbcols { grid-template-columns: repeat(5, 1fr); gap: 4px; }
+    .cs-rbcol, .cs-rbtulip { font-size: 8px; gap: 1px; }
+    .cs-rbhead { font-size: 9px; }
     .cs-close { font-size: 9px; padding: 5px 9px; gap: 9px; grid-template-columns: 1fr 1fr; }
     .sub { font-size: 8px; margin: 3px 0 0; }
     body, .cs-close { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
