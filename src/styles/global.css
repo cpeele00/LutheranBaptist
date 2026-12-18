@@ -154,13 +154,13 @@
   .rb-grid li { @apply my-1; }
   .rb-h3 { @apply font-sans text-navy; margin: 26px 0 10px; }
   .tulip { @apply grid gap-2.5; }
-  .tulip .row { @apply bg-paper border border-line rounded-xl; display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 12px 14px; border-left: 6px solid var(--gold); }
-  .tulip .row.agree { border-left-color: var(--green); } .tulip .row.mostly, .tulip .row.partly { border-left-color: var(--gold); } .tulip .row.disagree { border-left-color: var(--red); }
+  .tulip .row { @apply bg-paper border border-line rounded-xl; display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 12px 14px; border-top: 5px solid var(--gold); }
+  .tulip .row.agree { border-top-color: var(--green); } .tulip .row.mostly, .tulip .row.partly { border-top-color: var(--gold); } .tulip .row.disagree { border-top-color: var(--red); }
   .tulip .ltr { @apply font-sans font-extrabold text-[34px] leading-none text-navy text-center; }
   .tulip h4 { @apply font-sans text-base m-0 mb-1 flex flex-wrap gap-2 items-center; }
   .tulip p { @apply m-0 text-[15px]; }
   .tulip .lab { @apply font-sans font-extrabold text-[11px] tracking-[.08em] uppercase text-muted; }
-  .rb-banner { @apply rounded-r-xl text-sm mb-4; border-left: 5px solid var(--gold); background: color-mix(in srgb, var(--gold) 10%, var(--paper)); padding: 10px 14px; }
+  .rb-banner { @apply rounded-xl text-sm mb-4; border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line)); background: color-mix(in srgb, var(--gold) 10%, var(--paper)); padding: 10px 14px; }
   .cmp { @apply grid gap-3.5; grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); }
   .cmp > * { min-width: 0; }
   .cmp .card { border-top: 5px solid var(--line); }
