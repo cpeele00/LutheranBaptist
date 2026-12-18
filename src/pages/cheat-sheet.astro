@@ -1,86 +1,137 @@
 ---
 import Base from '../layouts/Base.astro';
+import { modules } from '../data/modules';
+const base = import.meta.env.BASE_URL;
+
+const rules = [
+  ['1. Burden on him.', '"Where does Scripture say that?" Ask for the verse for "symbol," "never," and "only."'],
+  ['2. Say what the text says.', 'Read the verse once with no commentary and ask what it says.'],
+  ['3. Concede first.', 'Faith is required, only God forgives, and some texts are debated. It builds trust.'],
+  ['4. Not Rome, not works.', 'God gives and we receive. The only thing the sinner does is believe a promise.'],
+];
+
+const cols = [
+  { claim: 'His claim: "an outward symbol of an inward work."',
+    verses: ['1 Pet 3:21 "baptism doth also now save us"', 'Acts 2:38; 22:16 (washed away)', 'Titus 3:5 washing of regeneration', 'Gal 3:27; Rom 6:3–4; Col 2:11–12', 'John 3:5; Mark 16:16'],
+    ask: ['What verse says baptism is "a symbol"?', '1 Pet 3:21: subject, verb, object?', 'Acts 22:16: Saul had believed for three days. When are his sins washed?', 'Whose act is baptism: God\'s or ours?', 'Where is the sinner\'s prayer in Scripture?'],
+    concede: ['Unbelief damns (Mark 16:16). Water alone isn\'t magic.'] },
+  { claim: 'His claim: "only believers who can profess."',
+    verses: ['Gen 17:7, 12 (infants, 8 days) + Rom 4:11', 'Col 2:11–12 circumcision ⇄ baptism', 'Acts 2:39 "to you, and to your children"', 'Luke 18:15–17 "infants"', 'Acts 16:15, 31–34 households'],
+    ask: ['What verse says "only those who can profess"?', 'Where does any apostle say "your children are no longer included"?', 'Mark 16:16 "believeth not": is that a newborn?', 'Who gives faith (Eph 2:8)?', 'Before 1500, who taught symbol-only?'],
+    concede: ['No verse says "baptize infants." The household texts are inference.'] },
+  { claim: 'His claim: "just a memorial."',
+    verses: ['Matt 26:26–28 "this is my body… for the remission of sins"', '1 Cor 10:16 communion of body and blood', '1 Cor 11:27–30 guilty of body and blood; sick and dead', 'Luke 22:19–20'],
+    ask: ['Did He say "is" or "represents"?', 'Why "for remission of sins" in the same sentence?', 'How can you be "guilty of the body and blood" by mishandling a symbol?', 'Whose act is the Supper: His giving or our remembering?', 'Who taught memorial-only before 1500?'],
+    concede: ['Bread stays bread (not Rome). John 6 isn\'t the lead text.'] },
+  { claim: 'His claim: "only God forgives. That\'s Catholic."',
+    verses: ['Mark 2:7 (agree!) → Matt 9:6–8', 'John 20:21–23 remit and retain', 'Matt 18:18 bind and loose', '2 Cor 2:10; 5:18–20', '2 Sam 12:13 Nathan to David'],
+    ask: ['Where does Scripture say forgiveness may <em>never</em> be spoken by a man?', 'Your church uses "bind" in Matt 18. What about "loose"?', 'Do you ever tell a weeping believer "God has forgiven you"?', 'If I believe "you\'re forgiven," what did I contribute?', 'Which verse says there are two kinds of forgiveness?'],
+    concede: ['Only God forgives. Private confession is voluntary. John 20:23 is debated.'] },
+  { claim: 'His claim: "once saved always saved."',
+    verses: ['Luke 8:13 "for a while believe"', 'John 15:1–6 branches in me', '1 Cor 10:12 "take heed lest he fall"', 'Heb 6:4–6; 10:26–31; Gal 5:4', '1 Pet 1:5 "kept… through faith"'],
+    ask: ['What happens to a believer who stops believing and never returns?', 'Heb 10:26: who is "we"?', 'If someone more devoted than you can be "never saved," what proves yours is real?', 'Does your assurance rest on a past prayer?', 'Where does God say "this is for you"?'],
+    concede: ['John 10 and Rom 8 are real promises. Peter and David were restored.'] },
+];
 ---
-<Base title="Debate Prep Cheat Sheet · One Page">
-<div class="cs"><div class="sheet">
-<header><h1>Debate Prep Cheat Sheet: Confessional Lutheran ⇄ IFB</h1><span>All five modules on one page. KJV. Verify every Confession and Father citation before quoting.</span></header>
+<Base title="One-Page Cheat Sheet · Debate Prep">
+  <header class="hero cs-hero">
+    <div class="wrap">
+      <div class="kicker sans">All five modules on one page</div>
+      <h1>Debate Prep Cheat Sheet: Confessional Lutheran ⇄ IFB</h1>
+      <p>KJV throughout. Verify every Confession and Father citation before quoting.</p>
+      <div class="mt-5 flex flex-wrap gap-2.5 sans cs-actions">
+        <a href={`${base}debate-prep-cheat-sheet.pdf`} class="btn !bg-white !text-[#17294a] !border-white no-underline inline-flex items-center">Download PDF</a>
+        <button type="button" id="print" class="!bg-transparent !text-white !border-white/40">Print this page</button>
+      </div>
+    </div>
+  </header>
 
-<div class="rules">
-  <div class="rule"><b>1. Burden on him.</b> "Where does Scripture say that?" Ask for the verse for "symbol," "never," and "only."</div>
-  <div class="rule"><b>2. Say what the text says.</b> Read the verse once with no commentary and ask what it says.</div>
-  <div class="rule"><b>3. Concede first.</b> Faith is required, only God forgives, and some texts are debated. It builds trust.</div>
-  <div class="rule"><b>4. Not Rome, not works.</b> God gives and we receive. The only thing the sinner does is believe a promise.</div>
-</div>
+  <main class="cs">
+    <section>
+      <div class="wrap">
+        <div class="grid g2 cs-rules">
+          {rules.map(([b, t]) => (
+            <div class="card cs-rule"><b class="sans text-navy">{b}</b> {t}</div>
+          ))}
+        </div>
+      </div>
+    </section>
 
-<div class="cols">
-  <div class="m"><h2>1 · Baptism saves</h2><div class="claim">His claim: "an outward symbol of an inward work."</div>
-    <div class="k v">Verses</div><ul><li>1 Pet 3:21 "baptism doth also now save us"</li><li>Acts 2:38; 22:16 (washed away)</li><li>Titus 3:5 washing of regeneration</li><li>Gal 3:27; Rom 6:3–4; Col 2:11–12</li><li>John 3:5; Mark 16:16</li></ul>
-    <div class="k q">Ask</div><ul><li>What verse says baptism is "a symbol"?</li><li>1 Pet 3:21: subject, verb, object?</li><li>Acts 22:16: Saul had believed for three days. When are his sins washed?</li><li>Whose act is baptism: God's or ours?</li><li>Where is the sinner's prayer in Scripture?</li></ul>
-    <div class="k c">Concede</div><ul><li>Unbelief damns (Mark 16:16). Water alone isn't magic.</li></ul></div>
+    <section>
+      <div class="wrap">
+        <div class="cs-cols">
+          {cols.map((c, i) => {
+            const m = modules[i];
+            return (
+              <div class="card cs-mod" style={`border-top:5px solid var(${i % 2 ? '--gold' : '--navy'})`}>
+                <h2><a href={`${base}modules/${m.slug}/`}>{m.n} · {m.short}</a></h2>
+                <div class="cs-claim">{c.claim}</div>
+                <div class="box q"><h5>Verses</h5><ul>{c.verses.map((v) => <li>{v}</li>)}</ul></div>
+                <div class="box b"><h5>Ask</h5><ul>{c.ask.map((v) => <li set:html={v} />)}</ul></div>
+                <div class="box a"><h5>Concede</h5><ul>{c.concede.map((v) => <li>{v}</li>)}</ul></div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
 
-  <div class="m"><h2>2 · Infant baptism</h2><div class="claim">His claim: "only believers who can profess."</div>
-    <div class="k v">Verses</div><ul><li>Gen 17:7, 12 (infants, 8 days) + Rom 4:11</li><li>Col 2:11–12 circumcision ⇄ baptism</li><li>Acts 2:39 "to you, and to your children"</li><li>Luke 18:15–17 "infants"</li><li>Acts 16:15, 31–34 households</li></ul>
-    <div class="k q">Ask</div><ul><li>What verse says "only those who can profess"?</li><li>Where does any apostle say "your children are no longer included"?</li><li>Mark 16:16 "believeth not": is that a newborn?</li><li>Who gives faith (Eph 2:8)?</li><li>Before 1500, who taught symbol-only?</li></ul>
-    <div class="k c">Concede</div><ul><li>No verse says "baptize infants." The household texts are inference.</li></ul></div>
+    <section>
+      <div class="wrap">
+        <div class="card cs-close">
+          <div><b class="sans">The "Catholic light" answer (one breath):</b> Rome adds priest-judge, required lists, satisfaction, indulgences and a hierarchy that holds the keys. We keep none of that. We confess that Christ gives these gifts by promise and we receive them by faith.</div>
+          <div><b class="sans">The closing question:</b> "When you doubt your salvation, what do you look at: your decision, your fruit, or something Christ said to you? Where did He say it, and to whom?" Then: baptized, absolved, fed.</div>
+        </div>
+        <p class="sub mt-4 text-sm">Gift pattern: Word + water (1–2) · Word + bread and wine (3) · Word spoken to you (4) · kept through these, not by self (5).</p>
+      </div>
+    </section>
+  </main>
+  <div class="h-10"></div>
 
-  <div class="m"><h2>3 · Lord's Supper</h2><div class="claim">His claim: "just a memorial."</div>
-    <div class="k v">Verses</div><ul><li>Matt 26:26–28 "this is my body… for the remission of sins"</li><li>1 Cor 10:16 communion of body and blood</li><li>1 Cor 11:27–30 guilty of body and blood; sick and dead</li><li>Luke 22:19–20</li></ul>
-    <div class="k q">Ask</div><ul><li>Did He say "is" or "represents"?</li><li>Why "for remission of sins" in the same sentence?</li><li>How can you be "guilty of the body and blood" by mishandling a symbol?</li><li>Whose act is the Supper: His giving or our remembering?</li><li>Who taught memorial-only before 1500?</li></ul>
-    <div class="k c">Concede</div><ul><li>Bread stays bread (not Rome). John 6 isn't the lead text.</li></ul></div>
-
-  <div class="m"><h2>4 · Absolution</h2><div class="claim">His claim: "only God forgives. That's Catholic."</div>
-    <div class="k v">Verses</div><ul><li>Mark 2:7 (agree!) → Matt 9:6–8</li><li>John 20:21–23 remit and retain</li><li>Matt 18:18 bind and loose</li><li>2 Cor 2:10; 5:18–20</li><li>2 Sam 12:13 Nathan to David</li></ul>
-    <div class="k q">Ask</div><ul><li>Where does Scripture say forgiveness may <em>never</em> be spoken by a man?</li><li>Your church uses "bind" in Matt 18. What about "loose"?</li><li>Do you ever tell a weeping believer "God has forgiven you"?</li><li>If I believe "you're forgiven," what did I contribute?</li><li>Which verse says there are two kinds of forgiveness?</li></ul>
-    <div class="k c">Concede</div><ul><li>Only God forgives. Private confession is voluntary. John 20:23 is debated.</li></ul></div>
-
-  <div class="m"><h2>5 · Apostasy</h2><div class="claim">His claim: "once saved always saved."</div>
-    <div class="k v">Verses</div><ul><li>Luke 8:13 "for a while believe"</li><li>John 15:1–6 branches in me</li><li>1 Cor 10:12 "take heed lest he fall"</li><li>Heb 6:4–6; 10:26–31; Gal 5:4</li><li>1 Pet 1:5 "kept… through faith"</li></ul>
-    <div class="k q">Ask</div><ul><li>What happens to a believer who stops believing and never returns?</li><li>Heb 10:26: who is "we"?</li><li>If someone more devoted than you can be "never saved," what proves yours is real?</li><li>Does your assurance rest on a past prayer?</li><li>Where does God say "this is for you"?</li></ul>
-    <div class="k c">Concede</div><ul><li>John 10 and Rom 8 are real promises. Peter and David were restored.</li></ul></div>
-</div>
-
-<div class="close">
-  <div><b>The "Catholic light" answer (one breath):</b> Rome adds priest-judge, required lists, satisfaction, indulgences and a hierarchy that holds the keys. We keep none of that. We confess that Christ gives these gifts by promise and we receive them by faith.</div>
-  <div><b>The closing question:</b> "When you doubt your salvation, what do you look at: your decision, your fruit, or something Christ said to you? Where did He say it, and to whom?" Then: baptized, absolved, fed.</div>
-</div>
-<div class="foot">Gift pattern: Word + water (1–2) · Word + bread and wine (3) · Word spoken to you (4) · kept through these, not by self (5). Print on letter, landscape.</div>
-</div></div>
-<div class="cs" style="padding:0 14px 40px;text-align:center"><div class="sheet sans" style="font-size:14px"><a href="{import.meta.env.BASE_URL}debate-prep-cheat-sheet.pdf">Download the printable PDF</a></div></div>
+  <script>
+    document.getElementById('print')?.addEventListener('click', () => window.print());
+  </script>
 </Base>
+
 <style is:global>
+  .cs-rules { grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); }
+  .cs-rule { border-left: 4px solid var(--gold); padding: 10px 14px; font-size: 15px; }
+  .cs-cols { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .cs-cols { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1024px) { .cs-cols { grid-template-columns: repeat(3, 1fr); } }
+  .cs-mod { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+  .cs-mod h2 { margin: 0; font-size: 18px; line-height: 1.25; }
+  .cs-mod h2 a { color: var(--navy); text-decoration: none; }
+  .cs-mod h2 a:hover { text-decoration: underline; }
+  .cs-claim { color: var(--muted); font-style: italic; font-size: 14px; margin-top: -4px; }
+  .cs-mod .box { display: block; margin: 0; font-size: 14px; border: 0; border-radius: 10px; padding: 10px 13px; }
+  .cs-mod .box.q { background: color-mix(in srgb, var(--navy) 10%, transparent); }
+  .cs-mod ul { margin: 0; padding-left: 18px; list-style: disc; }
+  .cs-mod li { margin-bottom: 3px; }
+  .cs-close { background: var(--navy); color: var(--paper); display: grid; gap: 16px; grid-template-columns: 1fr; border-color: var(--navy); }
+  .cs-close b { color: color-mix(in srgb, var(--gold) 55%, var(--paper)); }
+  @media (min-width: 760px) { .cs-close { grid-template-columns: 1fr 1fr; } }
 
-.cs{--navy:#1f3350;--gold:#a8741a;--red:#a23b2e;--green:#2f6b45;--ink:#1d2330;--muted:#5d6678;--paper:#fff;--line:#d8dce4;--bg:#f4f1ea}
-
-
-.cs{margin:0;background:var(--bg);color:var(--ink);font:13px/1.4 Georgia,serif;min-height:100vh}
-.cs h1,.cs h2,.cs h3,.cs .k{font-family:system-ui,-apple-system,Segoe UI,sans-serif}
-.sheet{max-width:1180px;margin:0 auto;padding:14px}
-header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--navy);padding-bottom:5px;margin-bottom:8px}
-h1{margin:0;font-size:19px;color:var(--navy)}
-header span{font:12px system-ui;color:var(--muted)}
-.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}
-.rule{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px;padding:5px 8px;font-size:11.5px}
-.rule b{font-family:system-ui;color:var(--navy)}
-.cols{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
-.m{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:7px;padding:6px 8px}
-.m:nth-child(even){border-top-color:var(--gold)}
-.m h2{margin:0;font-size:13px;color:var(--navy)}
-.m .claim{font-style:italic;color:var(--muted);margin:1px 0 4px;font-size:11px}
-.k{font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:5px 0 1px}
-.k.v{color:var(--gold)}.k.q{color:var(--navy)}.k.c{color:var(--green)}.k.x{color:var(--red)}
-.m ul{margin:0;padding-left:14px}
-.m li{margin-bottom:2px;font-size:11px}
-.close{margin-top:8px;background:var(--navy);color:#fff;border-radius:7px;padding:7px 12px;display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:11.5px}
-.close b{font-family:system-ui;color:#f1d9a0}
-.foot{margin-top:5px;font:10px system-ui;color:var(--muted)}
-@media screen and (max-width:900px){.cols,.rules,.close{grid-template-columns:1fr}}
-@media print{.cs{background:#fff;font-size:9.5px;line-height:1.25}.sheet{padding:0;max-width:none}
-header{margin-bottom:4px;padding-bottom:3px}.cs h1{font-size:15px}.cs header span{font-size:9.5px}
-.rules{gap:4px;margin-bottom:5px}.rule{font-size:9px;padding:3px 6px}
-.cols{gap:4px}.m{padding:4px 6px}.m h2{font-size:11px}.m .claim{font-size:9px;margin-bottom:2px}
-.k{font-size:8px;margin:3px 0 1px}.m ul{padding-left:11px}.m li{font-size:9px;margin-bottom:1px}
-.close{font-size:9px;padding:5px 9px;margin-top:5px;gap:9px}.foot{font-size:8px;margin-top:3px}}
-
-@media print{@page{size:letter landscape;margin:.3in}}
-.cs .sheet{box-sizing:border-box}.cs *{box-sizing:border-box}
+  @media print {
+    @page { size: letter landscape; margin: .3in; }
+    .cs-hero { background: none !important; color: var(--ink) !important; padding: 0 0 4px; border-bottom: 3px solid var(--navy); }
+    .cs-hero p, .cs-hero .kicker, .cs-actions { display: none; }
+    .cs-hero h1 { font-size: 15px; margin: 0; color: var(--navy); }
+    main.cs section { padding: 4px 0 0; }
+    .wrap { max-width: none; padding: 0; }
+    .card { box-shadow: none; border-radius: 6px; padding: 4px 6px; }
+    .cs-rules { grid-template-columns: repeat(4, 1fr); gap: 4px; }
+    .cs-rule { font-size: 9px; padding: 3px 6px; }
+    .cs-cols { grid-template-columns: repeat(5, 1fr); gap: 4px; }
+    .cs-mod { gap: 3px; }
+    .cs-mod h2 { font-size: 11px; }
+    .cs-claim { font-size: 9px; margin: 0; }
+    .cs-mod .box { font-size: 9px; padding: 2px 5px; }
+    .cs-mod .box h5 { font-size: 8px; margin-bottom: 1px; }
+    .cs-mod ul { padding-left: 11px; }
+    .cs-mod li { margin-bottom: 1px; }
+    .cs-close { font-size: 9px; padding: 5px 9px; gap: 9px; grid-template-columns: 1fr 1fr; }
+    .sub { font-size: 8px; margin: 3px 0 0; }
+    body, .cs-close { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
