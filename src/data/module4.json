@@ -295,7 +295,7 @@
    ]
   },
   {
-   "phase": "The \"Catholic light\" charge",
+   "phase": "The \"Catholic lite\" charge",
    "qs": [
     {
      "q": "What does Rome require of a penitent, and what do you think Lutherans require?",
@@ -305,7 +305,7 @@
     },
     {
      "q": "Do you agree Rome's indulgences and purgatory contradict Christ's finished work?",
-     "why": "Gets him to agree with us, and takes away \"Catholic light\" on penance.",
+     "why": "Gets him to agree with us, and takes away \"Catholic lite\" on penance.",
      "exp": "\"Yes.\"",
      "fol": "\"So do we, and that's what started the Reformation. Then what's left that makes us Roman? That we believe 'whose soever sins ye remit' means something?\""
     },
