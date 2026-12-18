@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import { modules } from '../data/modules';
+const base = import.meta.env.BASE_URL;
+---
+<Base title="Debate Prep · Confessional Lutheran ⇄ Independent Baptist">
+  <header class="hero">
+    <div class="wrap">
+      <div class="kicker sans">Conversational Debate Prep</div>
+      <h1>Confessional Lutheran ⇄ Independent Fundamental Baptist</h1>
+      <p>Five modules for a calm, systematic conversation about the means of grace. The strategy throughout: put the burden on him. Where does Scripture say it? Then read what it does say, one verse at a time.</p>
+      <div class="mt-5 flex flex-wrap gap-2.5 sans">
+        <a href={`${base}modules/baptism/`} class="btn !bg-white !text-[#17294a] !border-white no-underline inline-flex items-center">Start with Module 1</a>
+        <a href={`${base}cheat-sheet/`} class="btn !bg-transparent !text-white !border-white/40 no-underline inline-flex items-center">One-page cheat sheet</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2>The Modules</h2>
+        <p class="sub">Take them in order. Each builds on the one before: God gives, and we receive by faith.</p>
+        <div class="grid g2">
+          {modules.map((m) => (
+            <a href={`${base}modules/${m.slug}/`} class="card block no-underline !text-ink hover:!border-navy transition-colors">
+              <span class="tag t-navy">Module {m.n}</span>
+              <h3 class="sans text-xl text-navy mt-2 mb-1">{m.title}</h3>
+              <p class="m-0 text-muted">{m.blurb}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Ground Rules</h2>
+        <div class="grid g2">
+          <div class="card"><b class="sans text-navy">1 · Burden on him.</b> "Where does Scripture say that?" Ask for the verse behind "symbol," "never," and "only."</div>
+          <div class="card"><b class="sans text-navy">2 · Say what the text says.</b> Read the verse once with no commentary and ask what it says.</div>
+          <div class="card"><b class="sans text-navy">3 · Concede first.</b> Faith is required, only God forgives, and some texts are debated. It builds trust.</div>
+          <div class="card"><b class="sans text-navy">4 · Not Rome, not works.</b> God gives and we receive. The only thing the sinner does is believe a promise.</div>
+        </div>
+        <p class="sub mt-5 text-sm">Scripture is quoted from the KJV. Verify every Confession and Church Father citation before quoting it in the room.</p>
+      </div>
+    </section>
+  </main>
+  <div class="h-12"></div>
+</Base>

@@ -1,0 +1,44 @@
+---
+interface Q { q: string; why: string; exp: string; fol: string }
+const { phases, storageKey } = Astro.props as { phases: { phase: string; qs: Q[] }[]; storageKey: string };
+---
+<div id="qlist" data-key={storageKey}>
+  {phases.map((p, pi) => (
+    <div class="phase">
+      <h3><span>{pi + 1}</span>{p.phase}</h3>
+      {p.qs.map((x, qi) => (
+        <label class="q">
+          <input type="checkbox" data-id={`q${pi}_${qi}`} />
+          <div>
+            <div class="qt" set:html={x.q} />
+            <small><b>Why:</b> <Fragment set:html={x.why} /></small>
+            <small><b>Likely answer:</b> <Fragment set:html={x.exp} /></small>
+            <small><b>Follow up:</b> <Fragment set:html={x.fol} /></small>
+          </div>
+        </label>
+      ))}
+    </div>
+  ))}
+</div>
+
+<script>
+  const list = document.getElementById('qlist')!;
+  const key = list.dataset.key!;
+  const boxes = [...list.querySelectorAll<HTMLInputElement>('input[type=checkbox]')];
+  let done: Record<string, boolean> = {};
+  try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch {}
+  const prog = document.getElementById('prog');
+  const paint = () => {
+    boxes.forEach((b) => b.closest('.q')!.classList.toggle('done', b.checked));
+    if (prog) prog.textContent = `Rehearsed ${boxes.filter((b) => b.checked).length}/${boxes.length}`;
+  };
+  boxes.forEach((b) => (b.checked = !!done[b.dataset.id!]));
+  list.addEventListener('change', (e) => {
+    const c = e.target as HTMLInputElement;
+    if (!c.dataset.id) return;
+    done[c.dataset.id] = c.checked;
+    try { localStorage.setItem(key, JSON.stringify(done)); } catch {}
+    paint();
+  });
+  paint();
+</script>

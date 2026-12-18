@@ -1,0 +1,62 @@
+---
+import Base from './Base.astro';
+import { modules } from '../data/modules';
+interface Props { n: number; title: string; kicker: string; nav: [string, string][] }
+const { n, title, kicker, nav } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const prev = modules.find((m) => m.n === n - 1);
+const next = modules.find((m) => m.n === n + 1);
+---
+<Base title={`${title} · Debate Prep`}>
+  <header class="hero">
+    <div class="wrap">
+      <div class="kicker sans" set:html={kicker} />
+      <h1>{title}</h1>
+      <slot name="intro" />
+      <div class="mods sans">
+        {modules.map((m) => (
+          <a class:list={['mod', { on: m.n === n }]} href={`${base}modules/${m.slug}/`} aria-current={m.n === n ? 'page' : undefined}>{m.n} · {m.short}</a>
+        ))}
+      </div>
+    </div>
+  </header>
+
+  <nav class="secnav" aria-label="Sections">
+    <div class="wrap" id="navlinks">
+      {nav.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+      <span class="prog" id="prog"></span>
+    </div>
+  </nav>
+
+  <main>
+    <slot />
+    <div class="wrap">
+      <div class="pager sans">
+        {prev ? <a href={`${base}modules/${prev.slug}/`}><span class="text-muted text-xs">← Previous</span><br /><b>Module {prev.n}: {prev.title}</b></a> : <span />}
+        {next ? <a class="next" href={`${base}modules/${next.slug}/`}><span class="text-muted text-xs">Next →</span><br /><b>Module {next.n}: {next.title}</b></a> : <a class="next" href={base}><span class="text-muted text-xs">Done →</span><br /><b>Back to all modules</b></a>}
+      </div>
+    </div>
+  </main>
+
+  <div class="wrap"><footer class="modfoot"><div class="card"><slot name="footer" /></div></footer></div>
+
+  <script>
+    // Highlight the current section in the sticky nav and keep it scrolled into view.
+    const bar = document.getElementById('navlinks');
+    const links = [...document.querySelectorAll<HTMLAnchorElement>('#navlinks a')];
+    const obs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((en) => {
+          if (!en.isIntersecting) return;
+          links.forEach((a) => {
+            const on = a.getAttribute('href') === '#' + en.target.id;
+            a.classList.toggle('act', on);
+            if (on && bar) bar.scrollTo({ left: a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2, behavior: 'auto' });
+          });
+        });
+      },
+      { rootMargin: '-30% 0px -60% 0px' },
+    );
+    document.querySelectorAll('main section').forEach((s) => obs.observe(s));
+  </script>
+</Base>

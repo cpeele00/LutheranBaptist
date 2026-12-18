@@ -1,0 +1,159 @@
+---
+import Module from '../../layouts/Module.astro';
+import VerbGrid from '../../components/VerbGrid.astro';
+import TextCards from '../../components/TextCards.astro';
+import Objections from '../../components/Objections.astro';
+import QuestionLadder from '../../components/QuestionLadder.astro';
+import Timeline from '../../components/Timeline.astro';
+import Flashcards from '../../components/Flashcards.astro';
+import data from '../../data/module3.json';
+const nav = [["case", "The Case"], ["burden", "Burden of Proof"], ["words", "The Words"], ["rome", "Not Rome"], ["texts", "Key Texts"], ["objections", "His Objections"], ["questions", "Your Questions"], ["posture", "Concede / Avoid"], ["history", "History"], ["study", "Flashcards"]];
+---
+<Module n={3} title={"Module 3 — The Lord's Supper: \"This Is My Body\""} kicker={"Conversational Debate Prep · Confessional Lutheran ⇄ Independent Fundamental Baptist"} nav={nav}>
+  <p slot="intro" set:html={"Goal: put the burden where it belongs. Jesus said \"is,\" not \"represents.\" The question is who has to explain away the plain words, and what Paul's warnings in 1 Corinthians 10–11 mean if the Supper is only a memorial. This is Module 1's pattern again: it is Christ's gift to us, not our act for Him."} />
+  <Fragment slot="footer">
+  <div class="card">
+    <b class="sans">Sources to have handy (verify wording before quoting):</b>
+    Scripture (KJV). Augsburg Confession X (Lord's Supper) and XXIV (the Mass). Apology X and XXIV. Smalcald Articles III.VI. Small Catechism VI. Large Catechism V. Formula of Concord, Epitome and Solid Declaration VII. Luther, <em>That These Words of Christ "This Is My Body" Still Stand Firm Against the Fanatics</em> (1527); <em>Confession Concerning Christ's Supper</em> (1528). Marburg Colloquy (1529). Early church: Ignatius, <em>To the Smyrnaeans</em> 7; Justin Martyr, <em>First Apology</em> 66; Irenaeus, <em>Against Heresies</em> 4.18.5 and 5.2.2–3; Cyril of Jerusalem, <em>Catechetical Lectures</em> 22; Augustine, <em>Tractates on John</em> 80. Calvin, <em>Institutes</em> 4.17. Second London Baptist Confession (1689), ch. 30.
+  </div>
+</Fragment>
+<section id="case"><div class="wrap">
+  <h2>The Case in Five Lines</h2>
+  <p class="sub">If you only remember one panel, remember this one. Be honest up front: the "how" is a mystery, and you are not claiming to explain it. You are claiming to believe what He said.</p>
+  <div class="steps">
+    <div class="step"><div><b>Direction of action, again.</b> His view: we do it for Jesus, in obedience and remembrance. Christ's words: "Take, eat… given for you… shed for you." He is the giver, and we receive. Same as Module 1.</div></div>
+    <div class="step"><div><b>Jesus said "is."</b> Not "represents," not "is like." Scripture does use figures, but he has to show a signal in the context that this is one. The words around it ("Take, eat," "Drink ye all of it," "for this is my blood") are not the way anyone talks about a picture.</div></div>
+    <div class="step"><div><b>Paul treats it as far more than a memorial.</b> It is a "communion of the body and blood" (1 Cor 10:16). Abuse makes one "guilty of the body and blood of the Lord," and brings sickness and death (11:27–30). A symbol does not carry that kind of weight.</div></div>
+    <div class="step"><div><b>The cup is tied to forgiveness.</b> "Drink ye all of it; for this is my blood… shed for many for the remission of sins." The cross won forgiveness once for all, and the means of grace deliver it. Word and water in Baptism. Word and bread and wine in the Supper.</div></div>
+    <div class="step"><div><b>"Catholic light" fails, and the memorial view is the newcomer.</b> Bread stays bread in our teaching (1 Cor 11:26–28), the Mass is not a sacrifice, and both kinds go to all. The memorial-only view appears in the 1520s. Before that, the church confessed a real presence.</div></div>
+  </div>
+</div></section>
+<section id="burden"><div class="wrap">
+  <h2>Who Carries the Burden of Proof</h2>
+  <p class="sub">Don't open by defending. Ask where Scripture says "only a memorial," then show what Christ and Paul actually say.</p>
+
+  <div class="flow">
+    <div class="node n1"><h4 class="sans">1 · His claim</h4>"The Lord's Supper is an ordinance. The bread and juice are symbols that remind us of Christ's death. It's something we do in obedience."</div>
+    <div class="arrow">➜</div>
+    <div class="node n2"><h4 class="sans">2 · Your request</h4>"Where does Jesus or an apostle say the Supper is <em>only</em> a symbol? And what do 'Take, eat; this is my body' and '1 Cor 11:27' mean on that reading?"</div>
+    <div class="arrow">➜</div>
+    <div class="node n3"><h4 class="sans">3 · The text</h4>Matt 26 → Luke 22 → 1 Cor 10:16 → 1 Cor 11:23–32. Then ask: where is "represents"?</div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Two Directions</h3>
+  <div class="dir">
+    <div class="side bap">
+      <span class="tag t-red">The memorial view</span>
+      <div class="row"><div class="pill">Believer</div><div class="arr">➜</div><div class="pill">remembers, obeys</div><div class="arr">➜</div><div class="pill">Christ</div></div>
+      <ul><li>The Supper is something we do for the Lord.</li><li>The bread and cup picture what He did.</li><li>The main actor is the congregation.</li></ul>
+    </div>
+    <div class="side scr">
+      <span class="tag t-green">What Christ says</span>
+      <div class="row"><div class="pill">Christ</div><div class="arr">➜</div><div class="pill">gives body and blood</div><div class="arr">➜</div><div class="pill">Believer</div></div>
+      <ul><li>"Take, eat." "Drink ye all of it."</li><li>"Given for you." "Shed for you… for the remission of sins."</li><li>The main actor is Christ, the host and giver.</li></ul>
+    </div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Where Everybody Stands</h3>
+  <p class="sub" style="margin-top:-4px">Use this to show him how far out on the edge the memorial-only view is, even among Protestants.</p>
+  <div class="grid g2">
+    <div class="card fcard3"><h4>Rome</h4>Transubstantiation: the substance of bread and wine is replaced by Christ's body and blood. The Mass is a sacrifice offered for the living and the dead.</div>
+    <div class="card fcard3"><h4>Lutheran</h4>Bread and wine remain, and Christ's true body and blood are really given with them ("in, with, and under"). A gift received by faith, not a sacrifice offered.</div>
+    <div class="card fcard3"><h4>Calvin and the Reformed</h4>Christ is really present, but spiritually: believers are fed on Christ by faith, lifted up to heaven. Calvin explicitly rejected the idea of a "bare sign" (verify the reference in the <em>Institutes</em> 4.17).</div>
+    <div class="card fcard3"><h4>Zwingli, and today's IFB</h4>The Supper is a memorial and a testimony. "Is" means "signifies." Christ is not present in the Supper in any special way. First taught in the 1520s.</div>
+  </div>
+</div></section>
+<section id="words"><div class="wrap">
+  <h2>Read the Words Slowly</h2>
+  <p class="sub">Walk him through one step at a time. The last box is the one he has to fill in.</p>
+  <div class="thread">
+    <div class="th"><div class="ref">Matt 26:26</div><h4>"Take, eat"</h4>Jesus is giving. He hands the bread to the disciples. They are the recipients.</div>
+    <div class="th"><div class="ref">Matt 26:26</div><h4>"This is my body"</h4>The verb is "is" (<i>estin</i>). Not "represents," "pictures," or "reminds you of."</div>
+    <div class="th"><div class="ref">Luke 22:19</div><h4>"Given for you"</h4>The thing handed over is the body given for them. He names the gift and the recipients.</div>
+    <div class="th"><div class="ref">Matt 26:27</div><h4>"Drink ye all of it"</h4>A command to all, and to Jews who knew the ban on drinking blood (Lev 17:10–14).</div>
+    <div class="th"><div class="ref">Matt 26:28</div><h4>"For this is my blood"</h4>"For" ties the drinking to the blood: drink, because this is my blood.</div>
+    <div class="th"><div class="ref">Matt 26:28</div><h4>"…for the remission of sins"</h4>The blood is shed for forgiveness, and He puts it in their hands to drink.</div>
+    <div class="th"><div class="ref">1 Cor 10:16</div><h4>"The communion of the body"</h4>Paul, years later, calls the bread and cup a sharing (<i>koinōnia</i>) in His body and blood.</div>
+    <div class="th gap"><div class="ref">Where is it?</div><h4>"Represents"</h4>A verse where Jesus or an apostle says the Supper is only a symbol or memorial. Ask him to find it.</div>
+  </div>
+  <div class="note"><b class="sans">Use this fairly.</b> The fact that "is" is plain does not prove how the body is present. Don't claim to explain the manner. Say: "He said it, and I'm not going to improve on His words. I'm asking why you have to."</div>
+</div></section>
+<section id="rome"><div class="wrap">
+  <h2>"Catholic Light"? Where We Part from Rome</h2>
+  <p class="sub">He will say we are Catholic because we believe in the real presence. Show him the lines Lutherans draw. Ask him to point to where we agree with Rome on any of them.</p>
+
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome teaches</span><p style="margin:8px 0 0">The bread and wine are changed. Only the appearance of bread and wine remains (transubstantiation).</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">It stays bread and wine. Paul calls it "this bread" (1 Cor 11:26–28), and the bread we break <em>is</em> the communion of Christ's body (10:16). Both are in the text.</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome teaches</span><p style="margin:8px 0 0">The Mass is a sacrifice: the priest offers Christ to the Father again for the sins of the living and the dead.</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">Christ was offered "once for all" (Heb 10:10–14). The Supper is His testament: He gives us the fruits of His one sacrifice. Condemned in Apology XXIV.</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome historically</span><p style="margin:8px 0 0">The cup was withheld from the laity for centuries, and only the priest drank.</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">Both kinds for all: "Drink ye all of it" (Matt 26:27). Reformers insisted on the cup.</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome teaches</span><p style="margin:8px 0 0">Adoring the host, processions, Masses for the dead, and merit through participation.</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">"Take, eat," not "carry and worship." No merit: the Supper is received by faith in "given and shed for you." Rejected in the Confessions.</p></div>
+  </div>
+  <div class="note"><b class="sans">What we <em>do</em> share with historic Christianity:</b> the church from the Fathers onward confessed that Christ's body and blood are really given. That is not Roman. It is the shared belief that Rome later distorted and the memorial view later denied.</div>
+</div></section>
+<section id="texts"><div class="wrap">
+  <h2>Key Texts: Say, Expect, Answer, Ask</h2>
+  <p class="sub">KJV throughout. Open a card to see his likely reply and yours. John 6 and "fruit of the vine" are his best texts, so read those cards.</p>
+  <TextCards texts={data.TEXTS} />
+</div></section>
+<section id="objections"><div class="wrap">
+  <h2>His Likely Objections, with Short Replies</h2>
+  <p class="sub">Keep these conversational. Concede what's true first.</p>
+  <Objections items={data.OBJ} />
+</div></section>
+<section id="questions"><div class="wrap">
+  <h2>Your Question Ladder</h2>
+  <p class="sub">Ask in order. Tick them off as you rehearse. Progress saves in this browser.</p>
+  <QuestionLadder phases={data.QS} storageKey="bdp-m3-q" />
+</div></section>
+<section id="posture"><div class="wrap">
+  <h2>Posture: Concede Honestly, Avoid Traps</h2>
+  <p class="sub">The Supper is where you can sound most mysterious or most philosophical. Stay with the words of Christ and Paul.</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag t-green">Concede freely</span>
+      <ul class="list yes">
+        <li>"In remembrance of me" is in the text, and we do remember Him. We don't say the Supper is less than a remembrance.</li>
+        <li>The bread is still bread and the wine is still wine. Jesus says "fruit of the vine," and Paul says "this bread." So do we.</li>
+        <li>"Is" can mean "signifies" in Scripture (Gen 41:26; Gal 4:24). The question is what in this context says so.</li>
+        <li>John 6 is mainly about faith in Christ, and most Lutheran teachers don't treat it as a direct Supper text.</li>
+        <li>We don't know <em>how</em> He is present. "In, with, and under" says that He is, not how.</li>
+        <li>The cross won forgiveness once for all. The Supper doesn't add to it. It delivers it.</li>
+        <li>1 Cor 11 is also about divisions in the congregation. The "body" in verse 29 may include the church, as well as the Lord's body in the meal.</li>
+      </ul></div>
+    <div class="card"><span class="tag t-red">Avoid</span>
+      <ul class="list no">
+        <li>Leaning on John 6 as your lead text. It will get the answer "that's about believing."</li>
+        <li>Using the words "transubstantiation" or "consubstantiation" for our view. We reject the first, and we don't use the second.</li>
+        <li>Starting an argument about Christ's right hand or "ubiquity." It's a real second-level discussion, but not the first.</li>
+        <li>The Aramaic argument ("Jesus had no word for 'is'") from either side. The Spirit gave us the Greek text, with <i>estin</i>.</li>
+        <li>Fighting about grape juice versus wine in the first round. Ask for the verse that requires juice, but come back to the main point.</li>
+        <li>Saying anyone who misses the Supper is lost. The Supper is a gift that forgives and strengthens, not a toll booth.</li>
+        <li>Mocking "crackers and juice." Ask what Christ says it is.</li>
+        <li>Quoting Fathers or Confessions from memory. Look each up first.</li>
+      </ul></div>
+  </div>
+  <div class="note"><b class="sans">Common ground to use:</b> many IFB churches restrict the Supper to their own members ("closed communion"), as do confessional Lutherans. Ask why. If it's only a picture, why guard the table? That's Paul's logic in 1 Cor 11:28–29 too. Ask what his church does before assuming.</div>
+  <div class="note"><b class="sans">On unbelievers receiving:</b> Lutherans teach that all who eat and drink receive Christ's body and blood, to blessing for the believer and to judgment for the unbeliever (1 Cor 11:27–29). Calvin and the Reformed disagree. It's a real point of difference, and it's second-tier. Don't open with it.</div>
+</div></section>
+<section id="history"><div class="wrap">
+  <h2>History: Who Said What, and When</h2>
+  <p class="sub">The point isn't to rest on tradition. It is that for about fifteen centuries nobody read "this is my body" the way he does. Dates are approximate. Verify before quoting.</p>
+  <Timeline items={data.HIST} />
+  <div class="card" style="margin-top:12px"><b class="sans">If he says "Baptists have always held the memorial view":</b> ask for the earliest documented church or writer who taught "only a memorial" as settled doctrine, and where his line crosses the Reformation. The honest scholarly answer starts around 1521–1525, with Hoen and Zwingli. Berengar (11th century) is disputed and was forced to recant, and Wycliffe rejected transubstantiation but is usually read as keeping a real presence (verify both). Even the 1689 Particular Baptist confession says believers receive Christ "really and indeed… spiritually" (verify the wording). That's more than "only a symbol."</div>
+</div></section>
+<section id="study"><div class="wrap">
+  <h2>Flashcards</h2>
+  <p class="sub">Front: the reference. Back: the key words. Click the card or press Space to flip. Use ← → to move.</p>
+  <Flashcards texts={data.TEXTS} prefix="" hint="What does this say about the Supper?" />
+</div>
+</section>
+</Module>

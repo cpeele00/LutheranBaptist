@@ -1,0 +1,41 @@
+---
+const { texts, prefix = '', hint } = Astro.props as { texts: { ref: string; key: string; verb: string }[]; prefix?: string; hint: string };
+const deck = texts.map((t) => ({ f: t.ref, b: t.key, v: prefix + t.verb }));
+---
+<div class="fc" id="flash" data-deck={JSON.stringify(deck)}>
+  <div class="card2" id="fcard" role="button" tabindex="0" aria-label="Flashcard. Press Space to flip.">
+    <div class="face"><div class="big" id="fcfront"></div><div class="hint">{hint} (tap to flip)</div></div>
+    <div class="face back"><div class="big" id="fcback"></div><div class="hint" id="fcverb"></div></div>
+  </div>
+  <div class="ctl"><button id="prev">← Prev</button><span class="sans text-[13px] text-muted" id="fcnum"></span><button id="next">Next →</button><button id="shuf">Shuffle</button></div>
+</div>
+
+<script>
+  const root = document.getElementById('flash')!;
+  let deck: { f: string; b: string; v: string }[] = JSON.parse(root.dataset.deck!);
+  const $ = (s: string) => document.getElementById(s)!;
+  let idx = 0;
+  // Card text contains simple HTML entities/markup from the source data.
+  const strip = (h: string) => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent || ''; };
+  const draw = () => {
+    $('fcard').classList.remove('flip');
+    const c = deck[idx];
+    $('fcfront').textContent = c.f; $('fcback').textContent = strip(c.b); $('fcverb').textContent = c.v;
+    $('fcnum').textContent = `${idx + 1} / ${deck.length}`;
+  };
+  const flip = () => $('fcard').classList.toggle('flip');
+  $('fcard').addEventListener('click', flip);
+  $('next').onclick = () => { idx = (idx + 1) % deck.length; draw(); };
+  $('prev').onclick = () => { idx = (idx - 1 + deck.length) % deck.length; draw(); };
+  $('shuf').onclick = () => { deck = deck.map((x) => [Math.random(), x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]); idx = 0; draw(); };
+  document.addEventListener('keydown', (e) => {
+    const t = (document.activeElement as HTMLElement | null)?.tagName;
+    if (t === 'INPUT' || t === 'TEXTAREA' || t === 'BUTTON') return;
+    const r = $('study').getBoundingClientRect();
+    if (r.top > innerHeight || r.bottom < 0) return;
+    if (e.key === 'ArrowRight') $('next').click();
+    else if (e.key === 'ArrowLeft') $('prev').click();
+    else if (e.key === ' ') { e.preventDefault(); flip(); }
+  });
+  draw();
+</script>

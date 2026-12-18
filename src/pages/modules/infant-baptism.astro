@@ -1,0 +1,162 @@
+---
+import Module from '../../layouts/Module.astro';
+import VerbGrid from '../../components/VerbGrid.astro';
+import TextCards from '../../components/TextCards.astro';
+import Objections from '../../components/Objections.astro';
+import QuestionLadder from '../../components/QuestionLadder.astro';
+import Timeline from '../../components/Timeline.astro';
+import Flashcards from '../../components/Flashcards.astro';
+import data from '../../data/module2.json';
+const nav = [["case", "The Case"], ["burden", "Burden of Proof"], ["thread", "Covenant Thread"], ["faith", "The Faith Question"], ["texts", "Key Texts"], ["objections", "His Objections"], ["questions", "Your Questions"], ["posture", "Concede / Avoid"], ["history", "History"], ["study", "Flashcards"]];
+---
+<Module n={2} title={"Module 2 — Infant Baptism: Where Does Scripture Forbid It?"} kicker={"Conversational Debate Prep · Confessional Lutheran ⇄ Independent Fundamental Baptist"} nav={nav}>
+  <p slot="intro" set:html={"Goal: move the burden. Nobody claims a verse says \"baptize infants\" in so many words. The real question is whether God ever took children out of the place He gave them, and whether baptism is God's gift (Module 1) or our testimony."} />
+  <Fragment slot="footer">
+  <div class="card">
+    <b class="sans">Sources to have handy (verify wording before quoting):</b>
+    Scripture (KJV). Augsburg Confession IX (Baptism). Apology IX. Smalcald Articles III.V. Small Catechism IV. Large Catechism IV (the section defending infant baptism). Luther, <em>Concerning Rebaptism</em> (1528). Early church: Irenaeus, <em>Against Heresies</em> 2.22.4; Tertullian, <em>On Baptism</em> 18; Hippolytus (attributed), <em>Apostolic Tradition</em> 21; Origen, <em>Homilies on Leviticus</em> 8 and <em>Commentary on Romans</em> 5.9; Cyprian, <em>Epistle</em> 64; Augustine against the Pelagians. Peter the Venerable, <em>Against the Petrobrusians</em>.
+  </div>
+</Fragment>
+<section id="case"><div class="wrap">
+  <h2>The Case in Five Lines</h2>
+  <p class="sub">If you only remember one panel, remember this one. Be honest up front: this is a cumulative case, not a single proof-text.</p>
+  <div class="steps">
+    <div class="step"><div><b>Module 1 does most of the work.</b> If baptism is God washing, forgiving and giving new birth, then "an infant can't give a testimony" is beside the point. That objection only works if baptism is our testimony.</div></div>
+    <div class="step"><div><b>His rule needs a verse.</b> "Only those who can profess faith may be baptized" is a rule. The examples he cites (Acts 2, 8, 16) are adult converts. None says <em>only</em>.</div></div>
+    <div class="step"><div><b>God set the default.</b> For about 2,000 years, God told His people to give the covenant sign to eight-day-old boys (Gen 17). Peter says the promise is "to you, and to your children" (Acts 2:39). Paul ties baptism to circumcision (Col 2:11–12). Where does God take the children out?</div></div>
+    <div class="step"><div><b>Babies are sinners who need new birth, and God can give faith to the very young.</b> Ps 51:5, John 3:5–6; Ps 22:9, Luke 1:41–44, Matt 18:6, Matt 21:16. Faith is God's gift (Eph 2:8), not a function of age.</div></div>
+    <div class="step"><div><b>The "symbol only / believers only" combination is a 16th-century arrival.</b> The early church baptized infants. The first people to reject it as a rule were the Anabaptists in 1525.</div></div>
+  </div>
+</div></section>
+<section id="burden"><div class="wrap">
+  <h2>Who Carries the Burden of Proof</h2>
+  <p class="sub">Same strategy as Module 1: don't defend first. Ask for the verse behind his rule, then lay out what God actually did with children.</p>
+
+  <div class="flow">
+    <div class="node n1"><h4 class="sans">1 · His claim</h4>"Only those who can believe and profess faith may be baptized. Infant baptism is a man-made tradition (or a Catholic invention)."</div>
+    <div class="arrow">➜</div>
+    <div class="node n2"><h4 class="sans">2 · Your request</h4>"Where does the Bible say <em>only</em>? And where does God ever take children out of the place He gave them in His covenant?"</div>
+    <div class="arrow">➜</div>
+    <div class="node n3"><h4 class="sans">3 · The text</h4>Gen 17 → Joel 2:16 → Luke 18 → Acts 2:39 → Col 2:11–12. Then ask: where is the revocation?</div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Two Silences: Which Is Heavier?</h3>
+  <div class="dir">
+    <div class="side bap">
+      <span class="tag t-red">His silence</span>
+      <ul style="margin-top:10px">
+        <li>No NT verse says, "and the infant was baptized."</li>
+        <li>True. Concede it plainly.</li>
+        <li>Every NT baptism that is described is of a convert.</li>
+      </ul>
+    </div>
+    <div class="side scr">
+      <span class="tag t-green">Your silence</span>
+      <ul style="margin-top:10px">
+        <li>No NT verse says, "do not baptize children," or "your children are no longer included."</li>
+        <li>That silence comes after God's explicit command to include them (Gen 17).</li>
+        <li>Acts 15 and Galatians argue over circumcision at length. Nobody says, "and your babies are now excluded."</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note"><b class="sans">Be careful how you use this.</b> An argument from silence is a burden-shifter, not a proof. Say "the default was set by God and nobody revoked it," not "the Bible clearly commands infant baptism."</div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Vocabulary</h3>
+  <div class="grid g3">
+    <div class="card fcard3"><h4>Paedobaptism</h4>Baptism of infants and children of believers. Historic practice of Lutherans, Catholics, Orthodox, Anglicans, Reformed.</div>
+    <div class="card fcard3"><h4>Credobaptism</h4>"Believer's baptism": only those who profess faith. Baptists. Usually paired with "baptism is a symbol."</div>
+    <div class="card fcard3"><h4>Anabaptist</h4>"Re-baptizer." Zurich, 1525. Not the same as modern Baptists, but the first group to make "no infant baptism" a rule.</div>
+  </div>
+</div></section>
+<section id="thread"><div class="wrap">
+  <h2>The Covenant Thread</h2>
+  <p class="sub">Walk him down this line one step at a time. The last box is the one he has to fill in.</p>
+  <div class="thread">
+    <div class="th"><div class="ref">Gen 17:7, 12</div><h4>Infants get the sign</h4>God commands circumcision on the eighth day, even for those "born in the house."</div>
+    <div class="th"><div class="ref">Rom 4:11</div><h4>The sign is about faith's righteousness</h4>Circumcision was "a seal of the righteousness of the faith." Abraham: faith first. Isaac: sign first.</div>
+    <div class="th"><div class="ref">Joel 2:16</div><h4>Children in the assembly</h4>"Gather the children, and those that suck the breasts." Babies are counted as God's people at worship.</div>
+    <div class="th"><div class="ref">Luke 18:15–17</div><h4>Jesus receives infants</h4>"Suffer little children to come unto me, and forbid them not."</div>
+    <div class="th"><div class="ref">Acts 2:38–39</div><h4>Promise to children</h4>Baptism, forgiveness, the Spirit: "to you, and to your children."</div>
+    <div class="th"><div class="ref">Col 2:11–12</div><h4>Baptism and circumcision</h4>Paul links "the circumcision of Christ" with "buried with him in baptism."</div>
+    <div class="th gap"><div class="ref">Where is it?</div><h4>The revocation</h4>A verse where God says, "Your children are no longer included." Ask him to find it.</div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Two Situations, One Gift</h3>
+  <p class="sub" style="margin-top:-4px">He will quote adult-convert verses. Agree with them. Then show that Scripture has two situations, and that the order differs.</p>
+  <div class="dir">
+    <div class="side navy">
+      <span class="tag t-navy">Adult convert (mission field)</span>
+      <div class="row"><div class="pill">Hears the Word</div><div class="arr">➜</div><div class="pill">Believes</div><div class="arr">➜</div><div class="pill">Baptized</div></div>
+      <ul><li>Acts 2:41; 8:12; 16:31–33</li><li>Abraham, circumcised after he believed (Rom 4:11)</li><li>Lutherans baptize adult converts after instruction. No disagreement.</li></ul>
+    </div>
+    <div class="side gld">
+      <span class="tag t-gold">Child of believers (covenant household)</span>
+      <div class="row"><div class="pill">Baptized</div><div class="arr">➜</div><div class="pill">Taught</div><div class="arr">➜</div><div class="pill">Grows in faith</div></div>
+      <ul><li>Matt 28:19–20 lists baptizing first, then "teaching them to observe"</li><li>Isaac, circumcised at eight days (Gen 17:12; 21:4)</li><li>Eph 6:4: "bring them up in the nurture and admonition of the Lord"</li></ul>
+    </div>
+  </div>
+</div></section>
+<section id="faith"><div class="wrap">
+  <h2>The Faith Question: "Infants Can't Believe"</h2>
+  <p class="sub">This is his strongest-sounding objection. Three answers, in this order.</p>
+  <div class="grid g3">
+    <div class="card fcard3"><h4>1 · Baptism doesn't rest on the child's faith</h4>It rests on God's Word and promise. Faith doesn't make baptism; it receives it. (Large Catechism IV; verify paragraph numbers before quoting.) A promise is true whether or not the hearer can follow the grammar.</div>
+    <div class="card fcard3"><h4>2 · Scripture shows God giving faith to the very young</h4>Ps 22:9–10 ("hope… upon my mother's breasts"). Luke 1:41, 44 (the babe leaped for joy). Matt 18:6 ("little ones which believe in me"). Matt 21:16 ("babes and sucklings"). Faith is "the gift of God" (Eph 2:8). He is not limited by IQ or age.</div>
+    <div class="card fcard3"><h4>3 · His own system saves babies without a decision</h4>He almost certainly holds that infants who die are saved, with no conscious faith or "accepting Christ." So "faith first, consciously" is not a universal rule even for him. Ask where the "age of accountability" is in the Bible.</div>
+  </div>
+  <div class="note"><b class="sans">Honest caveat:</b> Luke 1 is an extraordinary case (John was "filled with the Holy Ghost, even from his mother's womb," Luke 1:15). Don't claim it proves every infant believes. Claim it proves God <em>can</em> work faith in the unborn, so age is no barrier.</div>
+</div></section>
+<section id="texts"><div class="wrap">
+  <h2>Key Texts: Say, Expect, Answer, Ask</h2>
+  <p class="sub">KJV throughout. Open a card to see his likely reply and yours. The last card is his own best text.</p>
+  <TextCards texts={data.TEXTS} />
+</div></section>
+<section id="objections"><div class="wrap">
+  <h2>His Likely Objections, with Short Replies</h2>
+  <p class="sub">Keep these conversational. Concede what's true first.</p>
+  <Objections items={data.OBJ} />
+</div></section>
+<section id="questions"><div class="wrap">
+  <h2>Your Question Ladder</h2>
+  <p class="sub">Ask in order. Tick them off as you rehearse. Progress saves in this browser.</p>
+  <QuestionLadder phases={data.QS} storageKey="bdp-m2-q" />
+</div></section>
+<section id="posture"><div class="wrap">
+  <h2>Posture: Concede Honestly, Avoid Traps</h2>
+  <p class="sub">Infant baptism is the point where you can overreach most easily. Staying modest here makes you more believable.</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag t-green">Concede freely</span>
+      <ul class="list yes">
+        <li>No verse says, "and they baptized an infant." Households are consistent with infants, not proof.</li>
+        <li>Every <em>described</em> baptism in Acts is of a convert. Lutherans baptize converts after instruction too.</li>
+        <li>Acts 16:34 and Acts 18:8 say the whole household believed. Some households were certainly adults.</li>
+        <li>The circumcision link is real but not one-to-one. Baptism is not merely "the new sign for the old covenant."</li>
+        <li>Being baptized as an infant doesn't save anyone who later rejects Christ. Nominal Christianity is a real problem; so are false professions in his church.</li>
+        <li>Parents' faith doesn't save the child. The child receives the gift for himself.</li>
+      </ul></div>
+    <div class="card"><span class="tag t-red">Avoid</span>
+      <ul class="list no">
+        <li>Saying "the Bible commands infant baptism" as if a verse says so. Say "the command is to baptize all nations, and children were never excluded."</li>
+        <li>Insisting there "must have been babies" in the households.</li>
+        <li>Leaning on 1 Cor 7:14. It's supporting at best.</li>
+        <li>Borrowing the Reformed argument wholesale. They treat baptism as a covenant <em>sign</em>. You say baptism <em>gives</em> (Module 1).</li>
+        <li>Saying all unbaptized infants are damned. The Confessions don't say it. Say that God has bound <em>us</em> to His means, but is not bound by them.</li>
+        <li>Mocking baby dedication. Ask gently where it's commanded.</li>
+        <li>Quoting Fathers from memory. Look each up first.</li>
+      </ul></div>
+  </div>
+  <div class="note"><b class="sans">On unbaptized infants:</b> AC IX rejects the view that children are saved without baptism as a normal path, and Lutherans insist on baptizing promptly. Lutherans do <em>not</em> declare lost the babies who die before baptism (a miscarried child, for instance). They entrust them to God's mercy and don't claim a promise God hasn't made. Verify wording in AC IX and Luther's pastoral writings before you state it.</div>
+</div></section>
+<section id="history"><div class="wrap">
+  <h2>History: Who Said What, and When</h2>
+  <p class="sub">The point is not to rest on tradition. It is that nobody read the Bible as "no infants" until 1525. Dates are approximate. Verify before quoting.</p>
+  <Timeline items={data.HIST} />
+  <div class="card" style="margin-top:12px"><b class="sans">If he says "There were always Baptists; the Waldensians, Anabaptists, Paulicians…" (Landmarkism / <em>Trail of Blood</em>):</b> concede one thing and ask for another. Some medieval dissenters, such as the followers of Peter of Bruys (12th century), did reject infant baptism, according to their opponents' writings. Ask for a documented, continuous line of churches holding his full package: believer-only baptism, baptism as symbol, and the rest. Most historians find none. The medieval Waldensians, for instance, baptized infants.</div>
+</div></section>
+<section id="study"><div class="wrap">
+  <h2>Flashcards</h2>
+  <p class="sub">Front: the reference. Back: what it says about children. Click the card or press Space to flip. Use ← → to move.</p>
+  <Flashcards texts={data.TEXTS} prefix="" hint="What does this say about children?" />
+</div>
+</section>
+</Module>

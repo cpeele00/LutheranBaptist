@@ -1,0 +1,11 @@
+---
+const { items } = Astro.props as { items: [string, string][] };
+---
+<div id="objlist">
+  {items.map((o) => (
+    <details>
+      <summary><span class="tag t-red">He says</span><span set:html={o[0]} /></summary>
+      <div class="body"><div class="box a" style="margin-top:12px"><h5>You say</h5><p set:html={o[1]} /></div></div>
+    </details>
+  ))}
+</div>

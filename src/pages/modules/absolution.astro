@@ -1,0 +1,160 @@
+---
+import Module from '../../layouts/Module.astro';
+import VerbGrid from '../../components/VerbGrid.astro';
+import TextCards from '../../components/TextCards.astro';
+import Objections from '../../components/Objections.astro';
+import QuestionLadder from '../../components/QuestionLadder.astro';
+import Timeline from '../../components/Timeline.astro';
+import Flashcards from '../../components/Flashcards.astro';
+import data from '../../data/module4.json';
+const nav = [["case", "The Case"], ["burden", "Burden of Proof"], ["words", "The Chain"], ["rome", "Not Rome"], ["texts", "Key Texts"], ["objections", "His Objections"], ["questions", "Your Questions"], ["posture", "Concede / Avoid"], ["history", "History"], ["study", "Flashcards"]];
+---
+<Module n={4} title={"Module 4 — Absolution: \"Whose Soever Sins Ye Remit\""} kicker={"Conversational Debate Prep · Confessional Lutheran ⇄ Independent Fundamental Baptist"} nav={nav}>
+  <p slot="intro" set:html={"Goal: show that Christ put His forgiveness into the mouths of His people, and that your Baptist friend already does a version of this every time he tells a troubled believer \"God has forgiven you.\" The real questions are on whose authority it is said, and whether it may be said to a person by name. This is Modules 1 and 3 again: forgiveness is Christ's gift to us, not our act toward Him."} />
+  <Fragment slot="footer">
+  <div class="card">
+    <b class="sans">Sources to have handy (verify wording before quoting):</b>
+    Scripture (KJV). Augsburg Confession XI (Confession), XII (Repentance), XXV (Confession); AC VIII (the minister's worthiness) and XIV (call). Apology XII and XIII. Smalcald Articles III.III, III.IV, III.VII, III.VIII. Treatise on the Power and Primacy of the Pope. Small Catechism: Confession and the Office of the Keys. Large Catechism: Brief Exhortation to Confession. Luther, <em>The Babylonian Captivity of the Church</em> (1520), on penance. Heidelberg Catechism Q83–85. Calvin, <em>Institutes</em> 3.4. Lateran IV (1215), canon 21. Council of Trent, Session 14 (1551). <em>Didache</em> 4.14 and 14.1. Tertullian, <em>On Penitence</em>. Ambrose, <em>On Penance</em>. Augustine against the Donatists.
+  </div>
+</Fragment>
+<section id="case"><div class="wrap">
+  <h2>The Case in Five Lines</h2>
+  <p class="sub">If you only remember one panel, remember this one. Say up front that only God forgives sins. That is the ground you and he share, and the whole module stands on it.</p>
+  <div class="steps">
+    <div class="step"><div><b>Direction of action, again.</b> His view: the sinner confesses privately to God and hopes. Christ's word: He sends people to tell the sinner, "your sins are forgiven." Forgiveness comes down to you, spoken from outside you.</div></div>
+    <div class="step"><div><b>Only God forgives, and He has given it to be spoken by men.</b> Jesus forgave sins, and Matthew says God "had given such power unto men" (Matt 9:8). Then: "As my Father hath sent me, even so send I you… Whose soever sins ye remit, they are remitted" (John 20:21–23). Paul forgave "in the person of Christ" (2 Cor 2:10). The pastor is an ambassador, not a second savior.</div></div>
+    <div class="step"><div><b>The Keys belong to the church.</b> "Bind" and "loose" are given to the whole church in Matt 18:18, in the same chapter his church uses for discipline. Ask him why his church uses the binding and not the loosing.</div></div>
+    <div class="step"><div><b>He already does it.</b> When his pastor tells a repentant believer "God has forgiven you, go in peace," that is absolution in everything but the name. Absolution is just the Gospel spoken in the first person.</div></div>
+    <div class="step"><div><b>Not "Catholic light," and not works.</b> No priest-judge, no required list of sins, no satisfaction, no indulgences. Nothing is offered to God. The only thing the sinner does is believe what he is told, and that is faith, not a work.</div></div>
+  </div>
+</div></section>
+<section id="burden"><div class="wrap">
+  <h2>Who Carries the Burden of Proof</h2>
+  <p class="sub">Don't open by defending. Ask where Scripture forbids one believer from speaking Christ's forgiveness to another, then walk through what Christ and Paul actually say.</p>
+
+  <div class="flow">
+    <div class="node n1"><h4 class="sans">1 · His claim</h4>"Forgiveness is between you and God alone. A pastor can't forgive sins. That's Catholic."</div>
+    <div class="arrow">➜</div>
+    <div class="node n2"><h4 class="sans">2 · Your request</h4>"Where does Scripture say that forgiveness may <em>never</em> be spoken to a person by a man Christ has sent? And what do John 20:23 and 2 Cor 2:10 mean on that reading?"</div>
+    <div class="arrow">➜</div>
+    <div class="node n3"><h4 class="sans">3 · The text</h4>Matt 9:8 → John 20:21–23 → Matt 18:18 → 2 Cor 2:10 → 2 Cor 5:18–20. Then ask: where is "never"?</div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Two Directions</h3>
+  <div class="dir">
+    <div class="side bap">
+      <span class="tag t-red">His view</span>
+      <div class="row"><div class="pill">Sinner</div><div class="arr">➜</div><div class="pill">confesses privately</div><div class="arr">➜</div><div class="pill">God</div></div>
+      <ul><li>Comfort rests on my confession and my sincerity.</li><li>I hear nothing back except what I feel.</li><li>The main actor is the sinner.</li></ul>
+    </div>
+    <div class="side scr">
+      <span class="tag t-green">What Christ gave</span>
+      <div class="row"><div class="pill">Christ</div><div class="arr">➜</div><div class="pill">speaks through His servant</div><div class="arr">➜</div><div class="pill">Sinner</div></div>
+      <ul><li>"Receive ye the Holy Ghost: whose soever sins ye remit…"</li><li>"In the person of Christ… in Christ's stead."</li><li>The main actor is Christ, who speaks, and the sinner receives.</li></ul>
+    </div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Where Everybody Stands</h3>
+  <p class="sub" style="margin-top:-4px">Use this to show him the range of views. The Reformed side may surprise him.</p>
+  <div class="grid g2">
+    <div class="card fcard3"><h4>Rome</h4>Sacrament of Penance: confess all mortal sins to a priest, who judges and absolves. The penitent then performs satisfaction (penances). Tied to indulgences and purgatory.</div>
+    <div class="card fcard3"><h4>Lutheran</h4>Absolution is Christ's own forgiveness spoken by His called servant. Private confession is voluntary and no list is required. No satisfaction, because Christ's is complete. Received by faith alone.</div>
+    <div class="card fcard3"><h4>Reformed</h4>The Keys are the preaching of the gospel and church discipline, and the gospel is declared as a promise to believers (Heidelberg Catechism Q83–85; verify). Calvin allowed voluntary private confession for comfort (verify <em>Institutes</em> 3.4).</div>
+    <div class="card fcard3"><h4>IFB</h4>Confess to God alone (1 John 1:9). Pastor preaches and leads church discipline (Matt 18). Often adds "priesthood of every believer" and "positional vs. fellowship forgiveness." Ask how he describes his own practice first.</div>
+  </div>
+</div></section>
+<section id="words"><div class="wrap">
+  <h2>The Chain of Authority</h2>
+  <p class="sub">Walk him through one link at a time. The last box is the one he has to fill in.</p>
+  <div class="thread">
+    <div class="th"><div class="ref">Mark 2:7</div><h4>"Who can forgive sins but God only?"</h4>The scribes were right about that. Agree with them before you go further.</div>
+    <div class="th"><div class="ref">Matt 9:6</div><h4>"The Son of man hath power on earth to forgive sins"</h4>Jesus does it, and says why: so that you may know He has that authority on earth.</div>
+    <div class="th"><div class="ref">Matt 9:8</div><h4>"…God, which had given such power unto men"</h4>The crowd glorifies God for giving this to <em>men</em> (plural). Honest note: they may mean the man Jesus. Treat this as supporting, not decisive.</div>
+    <div class="th"><div class="ref">John 20:21</div><h4>"As my Father hath sent me, even so send I you"</h4>A real commission. The Father sent the Son, and the Son sends the apostles.</div>
+    <div class="th"><div class="ref">John 20:22–23</div><h4>"Whose soever sins ye remit, they are remitted"</h4>The Spirit is given, then the Keys: remit and retain. He says it on Easter night, with nothing else to explain it.</div>
+    <div class="th"><div class="ref">Matt 18:18–20</div><h4>"Whatsoever ye shall bind… loose"</h4>Said to the church, with Christ "in the midst." The same text his church uses for discipline.</div>
+    <div class="th"><div class="ref">2 Cor 2:10; 5:18–20</div><h4>"In the person of Christ… in Christ's stead"</h4>Paul forgives and speaks as an ambassador. "Hath committed unto us the word of reconciliation."</div>
+    <div class="th gap"><div class="ref">Where is it?</div><h4>"Never"</h4>A verse that says forgiveness may only be spoken to God and never by a man in Christ's name. Ask him to find it.</div>
+  </div>
+  <div class="note"><b class="sans">Use this fairly.</b> This module's texts are more contested than Baptism's or the Supper's. John 20:23 is argued both ways, and 2 Cor 2:10 has a church-discipline context. Your strongest moves are the cumulative case, the Matt 18 question, and the mirror question about what his own pastor says to a troubled believer. Don't hang everything on one verse.</div>
+</div></section>
+<section id="rome"><div class="wrap">
+  <h2>"Catholic Light"? Where We Part from Rome</h2>
+  <p class="sub">The Reformation began over penance and indulgences. Luther's whole point was that forgiveness is a promise to be believed, not a transaction. Show him the lines we draw.</p>
+
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome teaches</span><p style="margin:8px 0 0">The priest is a judge. Absolution is a judicial act that depends on the penitent completing the sacrament's parts: contrition, confession, and satisfaction.</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">The pastor is a servant and herald. He declares Christ's forgiveness "by virtue of his office… in the stead and by the command of" Christ (liturgical wording varies; verify). He doesn't judge whether you've done enough.</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome teaches</span><p style="margin:8px 0 0">All mortal sins must be listed to a priest, and annual confession is required (Lateran IV, 1215; Trent 14).</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">Private confession is kept as a comfort, but it is voluntary and listing every sin is not necessary (Augsburg Confession XI). Psalm 19:12 says who can understand his errors?</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome teaches</span><p style="margin:8px 0 0">Satisfaction, indulgences and purgatory: temporal punishment remains for the believer, and acts of penance help pay it.</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">Christ's satisfaction is complete. We reject satisfactions, indulgences and purgatory. "It is finished" means it is finished.</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">Rome teaches</span><p style="margin:8px 0 0">A priestly hierarchy holds the Keys. Matt 16:19 is read as Peter, and then the popes.</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">The Keys belong to the whole church (Matt 18:18; John 20:23), exercised publicly by called pastors. Peter's confession is the rock (Matt 16:16–18), and there is no papacy. (Treatise on the Power and Primacy of the Pope; verify section numbers.)</p></div>
+  </div>
+  <div class="note"><b class="sans">What we <em>do</em> share with historic Christianity:</b> the church from the earliest centuries practiced the Keys: restoring the repentant and excluding the unrepentant. That is not Roman. Rome later distorted it with enumeration, satisfaction and indulgences, and the memorial-minded Protestants later dropped the personal word altogether.</div>
+</div></section>
+<section id="texts"><div class="wrap">
+  <h2>Key Texts: Say, Expect, Answer, Ask</h2>
+  <p class="sub">KJV throughout. Open a card to see his likely reply and yours. John 20, 2 Cor 2, and 1 John 1:9 are the cards to read twice.</p>
+  <TextCards texts={data.TEXTS} />
+</div></section>
+<section id="objections"><div class="wrap">
+  <h2>His Likely Objections, with Short Replies</h2>
+  <p class="sub">Keep these conversational. Concede what's true first.</p>
+  <Objections items={data.OBJ} />
+</div></section>
+<section id="questions"><div class="wrap">
+  <h2>Your Question Ladder</h2>
+  <p class="sub">Ask in order. Tick them off as you rehearse. Progress saves in this browser.</p>
+  <QuestionLadder phases={data.QS} storageKey="bdp-m4-q" />
+</div></section>
+<section id="posture"><div class="wrap">
+  <h2>Posture: Concede Honestly, Avoid Traps</h2>
+  <p class="sub">Absolution is where Lutherans are most easily misheard as Roman. Say plainly what you do not claim.</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag t-green">Concede freely</span>
+      <ul class="list yes">
+        <li>Only God forgives sins (Mark 2:7). The pastor has no power of his own and forgives only as Christ's ambassador.</li>
+        <li>The cross won forgiveness once for all. Absolution doesn't add to it. It delivers it.</li>
+        <li>A believer may and should confess directly to God (1 John 1:9). Lutherans do this daily.</li>
+        <li>Private confession to a pastor is voluntary. It is not required for salvation, and no list of sins is required.</li>
+        <li>No verse commands formal private confession to a pastor. What Christ commands is the Keys (John 20:23; Matt 18:18).</li>
+        <li>John 20:23 is debated, and some read "are remitted" as announcing what heaven has done. That's close to what we say.</li>
+        <li>2 Cor 2:10 has a church-discipline setting, and 2 Cor 5:20 is often read as evangelism. They support the case together with the others, not alone.</li>
+        <li>A pastor's sin does not undo what Christ's word does.</li>
+      </ul></div>
+    <div class="card"><span class="tag t-red">Avoid</span>
+      <ul class="list no">
+        <li>Saying the pastor forgives on his own authority. Always say "in Christ's stead, by His command."</li>
+        <li>Saying private confession is required, or that you must confess to be saved.</li>
+        <li>Making the Greek tense of <i>apheōntai</i> your trump card. It is a perfect passive in most texts, with a textual variant (verify). It is a side point.</li>
+        <li>Going down the Peter and papacy road. Say the Keys belong to the church (Matt 18:18) and move on.</li>
+        <li>Arguing about whether Absolution is a "sacrament." The Apology uses the word loosely (verify XIII), and this is a label debate.</li>
+        <li>Mocking the confessional booth or "Father so-and-so." Keep it about the text.</li>
+        <li>Quoting Fathers or Confessions from memory. Look each up first.</li>
+        <li>Implying someone who never confesses privately is unsaved.</li>
+      </ul></div>
+  </div>
+  <div class="note"><b class="sans">The mirror question:</b> ask him what his pastor says to a believer in tears over a sin. If it's "God has forgiven you, go in peace," then he is already speaking absolution, and your question is only whether he can say it on a basis other than "I felt it." Don't be smug. Let him find it.</div>
+  <div class="note"><b class="sans">Church discipline is common ground:</b> IFB churches generally practice Matt 18 discipline, and many restore repentant members publicly. Ask what his church says when it restores someone. That is loosing. If he says, "we forgive him," ask in whose name and by what authority.</div>
+</div></section>
+<section id="history"><div class="wrap">
+  <h2>History: Who Said What, and When</h2>
+  <p class="sub">The point is not to rest on tradition. It is that Christians from the apostles on understood the church as administering forgiveness, with disputes about <em>how</em> and not <em>whether</em>. Dates are approximate. Verify before quoting.</p>
+  <Timeline items={data.HIST} />
+  <div class="card" style="margin-top:12px"><b class="sans">If he says "The church never taught this, it was Rome's invention":</b> ask when the church stopped treating forgiveness as something spoken through its ministry, and who objected. The Roman additions (required enumeration, satisfaction, indulgences) have dates, and the Reformers removed those. The Keys themselves are in John 20 and Matt 18. Also ask what his church does in discipline and restoration, since that is the same Keys used in a different way.</div>
+</div></section>
+<section id="study"><div class="wrap">
+  <h2>Flashcards</h2>
+  <p class="sub">Front: the reference. Back: the key words. Click the card or press Space to flip. Use ← → to move.</p>
+  <Flashcards texts={data.TEXTS} prefix="" hint="What does this say about forgiveness?" />
+</div>
+</section>
+</Module>

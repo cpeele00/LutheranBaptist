@@ -1,0 +1,384 @@
+{
+ "VERBS": [
+  [
+   "Saves",
+   "1 Pet 3:21 · Mark 16:16"
+  ],
+  [
+   "Forgives sins",
+   "Acts 2:38"
+  ],
+  [
+   "Washes away sins",
+   "Acts 22:16 · 1 Cor 6:11"
+  ],
+  [
+   "Gives new birth",
+   "John 3:5 · Titus 3:5"
+  ],
+  [
+   "Unites us to Christ's death and resurrection",
+   "Rom 6:3–4 · Col 2:12"
+  ],
+  [
+   "Clothes us with Christ",
+   "Gal 3:26–27"
+  ],
+  [
+   "Circumcises the heart",
+   "Col 2:11–12"
+  ],
+  [
+   "Cleanses and sanctifies",
+   "Eph 5:25–27"
+  ],
+  [
+   "Gives the Holy Ghost",
+   "Acts 2:38 · Titus 3:5–6"
+  ],
+  [
+   "Makes disciples",
+   "Matt 28:19"
+  ]
+ ],
+ "TEXTS": [
+  {
+   "id": "matt28",
+   "ref": "Matthew 28:19–20",
+   "verb": "Instituted by Christ",
+   "cat": "Institution",
+   "key": "Christ's own command: disciples are made by baptizing into the Triune name",
+   "kjv": "Go ye therefore, and <b>teach</b> all nations, <b>baptizing them in the name of the Father, and of the Son, and of the Holy Ghost</b>: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world.",
+   "point": "Baptism is not a church custom or an optional add-on. The risen Lord, with \"all power\" (v. 18), commands it. KJV \"teach\" is literally <em>make disciples</em>, and baptizing is part of how that happens. \"In the name\" is singular: the one Triune name is put on the person.",
+   "baptist": "\"It's an ordinance, a command to obey after you're saved. Salvation comes first, then you follow the Lord in baptism.\"",
+   "answer": "Agreed that it's commanded. But the text says nothing about \"after.\" Christ says to make disciples by baptizing and teaching. And the name is placed <em>on</em> the person, just as in Numbers 6:27, where the priests \"put my name upon the children of Israel; and I will bless them.\" When God puts His name on you, that is something God does.",
+   "ask": "In baptism, who is acting: we, or the Triune God whose name is put on the person?"
+  },
+  {
+   "id": "mark16",
+   "ref": "Mark 16:16",
+   "verb": "Saves",
+   "cat": "Saves",
+   "key": "\"He that believeth and is baptized shall be saved\"",
+   "kjv": "<b>He that believeth and is baptized shall be saved</b>; but he that believeth not shall be damned.",
+   "point": "Christ Himself joins faith and baptism and attaches the result: <em>saved</em>. Not \"shall be obedient.\" Not \"shall testify.\"",
+   "baptist": "\"The second half says only unbelief damns, not lack of baptism. And the long ending of Mark isn't even in the oldest manuscripts.\"",
+   "answer": "Both fair, and we agree unbelief is what damns. That doesn't empty the first half. Christ says that believing and being baptized results in being saved. If the verse only meant baptism is an optional symbol, it would be hard to explain why He put it there. On the manuscripts, concede the question and move on: the case doesn't depend on this verse alone (Acts 22, 1 Pet 3, Titus 3).",
+   "ask": "If baptism has no part in being saved, why does Jesus put it in the same sentence as \"saved\"?"
+  },
+  {
+   "id": "john3",
+   "ref": "John 3:5",
+   "verb": "Gives new birth",
+   "cat": "Regeneration",
+   "key": "\"born of water and of the Spirit\"",
+   "kjv": "Jesus answered, Verily, verily, I say unto thee, <b>Except a man be born of water and of the Spirit</b>, he cannot enter into the kingdom of God.",
+   "point": "New birth is the entry into the kingdom, and it comes by <em>water and the Spirit</em> together, one new birth with two named elements.",
+   "baptist": "\"'Water' means physical birth,\" or \"the Word of God,\" or \"it's just a picture of the Spirit.\"",
+   "answer": "If \"water\" were physical birth, Jesus would be saying \"unless you've been born physically and spiritually,\" which Nicodemus (v. 4) had already shown he understood. Ask him what Nicodemus's question was. The Word view doesn't explain why Jesus says <em>water</em>. Immediately after (3:22–23; 4:1–2) John shows Jesus' disciples baptizing. Early Christian writers read this as baptism almost universally.",
+   "ask": "What does \"water\" mean here? And is \"born of water and of the Spirit\" one birth or two?"
+  },
+  {
+   "id": "acts2",
+   "ref": "Acts 2:38–39",
+   "verb": "Forgives sins · gives the Spirit",
+   "cat": "Forgiveness",
+   "key": "\"be baptized… for the remission of sins… the gift of the Holy Ghost\"",
+   "kjv": "Then Peter said unto them, Repent, and <b>be baptized every one of you in the name of Jesus Christ for the remission of sins</b>, and ye shall receive the gift of the Holy Ghost. For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call.",
+   "point": "Asked \"what shall we do?\" (v. 37), Peter answers with baptism for forgiveness and the gift of the Spirit. Note that v. 39 is the promise that goes with baptism, and it extends \"to your children.\" (Module 2.)",
+   "baptist": "\"The Greek <em>eis</em> means 'because of'. They were baptized <em>because</em> their sins were already forgiven.\" Or: \"'Repent' is plural and 'be baptized' is singular, so repentance is what saves.\"",
+   "answer": "Say it calmly: <em>eis</em> is routinely \"into / unto / for.\" Matthew 26:28 uses the same phrase, Christ's blood shed \"for the remission of sins,\" and no one reads that as \"because sins were already forgiven.\" Mark 1:4 and Luke 3:3 speak the same way about John's baptism. The KJV reads \"for the remission of sins,\" which is how the church has read it for 2,000 years. Some respected Baptist scholars do argue for the causal reading, so don't say it's impossible. Say that it's not the natural reading and has to be argued <em>against</em> the plain sense.",
+   "ask": "Would you read Matthew 26:28 as \"shed because sins were already forgiven\"? Same Greek phrase."
+  },
+  {
+   "id": "acts22",
+   "ref": "Acts 22:16 (cf. 9:17–18)",
+   "verb": "Washes away sins",
+   "cat": "Forgiveness",
+   "key": "\"be baptized, and wash away thy sins\"",
+   "kjv": "And now why tarriest thou? arise, and <b>be baptized, and wash away thy sins</b>, calling on the name of the Lord.",
+   "point": "Saul had already seen the risen Lord, called Him \"Lord\" (9:5; 22:10), and prayed and fasted for three days. By any Baptist standard he was a believer. Yet Ananias says his sins are still to be washed away, in baptism. Believing came first. Washing came <em>in</em> baptism.",
+   "baptist": "\"Saul's sins were washed when he called on the name of the Lord. Baptism is what the verse says <em>after</em>, as a picture.\"",
+   "answer": "Ananias gives two parallel commands: <em>be baptized</em> and <em>wash away your sins</em>. He doesn't say \"get baptized to show your sins are washed.\" And he ties the two with \"calling on the name of the Lord\": in the baptism, Saul calls on the Lord and the Lord washes. There's no verse where \"wash away sins\" means \"picture that sins were washed.\"",
+   "ask": "According to Ananias, when were Saul's sins washed away? Read me the verse again, slowly."
+  },
+  {
+   "id": "rom6",
+   "ref": "Romans 6:3–4",
+   "verb": "Unites to Christ's death and resurrection",
+   "cat": "Union",
+   "key": "\"baptized into his death… buried with him by baptism\"",
+   "kjv": "Know ye not, that so many of us as were <b>baptized into Jesus Christ were baptized into his death</b>? Therefore we are <b>buried with him by baptism into death</b>: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.",
+   "point": "Paul's argument for holy living is \"you've been baptized into Christ's death.\" That argument works only if something real happened in baptism. Paul wrote to a church he had never visited and says \"know ye not,\" assuming they all knew what baptism did.",
+   "baptist": "\"Verse 5 says 'likeness of his death.' It's a picture of death, burial, and resurrection, that's why we immerse.\"",
+   "answer": "Notice the prepositions: baptized <em>into</em> Christ, <em>into</em> His death, buried with Him <em>by (dia, through)</em> baptism. Paul says we are <em>united</em> with Him (v. 5). That is not a picture of union; it is union. If baptism were only a symbol of something that happened earlier, the argument \"how shall we live any longer in sin?\" (v. 2) would have no force.",
+   "ask": "If baptism is only a picture, how does a picture put me into Christ's death?"
+  },
+  {
+   "id": "gal3",
+   "ref": "Galatians 3:26–27",
+   "verb": "Clothes us with Christ",
+   "cat": "Union",
+   "key": "\"as many as have been baptized into Christ have put on Christ\"",
+   "kjv": "For ye are all the children of God <b>by faith in Christ Jesus</b>. For <b>as many of you as have been baptized into Christ have put on Christ</b>.",
+   "point": "Verse 26 gives the faith. Verse 27 explains how we are in Christ: baptism. Paul links them with \"for,\" so baptism is how the sonship of v. 26 is given, not an extra.",
+   "baptist": "\"This is spiritual baptism, being placed into Christ by the Spirit. It isn't about water.\"",
+   "answer": "Paul writes to whole congregations (\"as many of you as...\"), and says all of them had been baptized into Christ. He speaks as though every Christian had been. Ask him where the New Testament ever speaks of a Christian who is not baptized in water. The simplest reading is that being baptized and being clothed with Christ go together.",
+   "ask": "Paul says \"as many as have been baptized.\" Do you think he means that some of the Galatians had not been, and so had not put on Christ?"
+  },
+  {
+   "id": "col2",
+   "ref": "Colossians 2:11–12",
+   "verb": "Circumcises the heart · raises with Christ",
+   "cat": "Union",
+   "key": "\"through the faith of the operation of God\"",
+   "kjv": "In whom also ye are circumcised with the circumcision made without hands, in putting off the body of the sins of the flesh by the circumcision of Christ: <b>Buried with him in baptism, wherein also ye are risen with him through the faith of the operation of God</b>, who hath raised him from the dead.",
+   "point": "This verse answers the \"it's our work\" idea directly: baptism is described as the working of <em>God</em> (\"the operation of God\"), received through faith. It also links baptism to circumcision, which is the bridge to infant baptism (Module 2).",
+   "baptist": "\"Baptism is our testimony that we've died to sin and been raised to walk in newness of life.\"",
+   "answer": "Paul doesn't say the operation is ours, he says it is <em>God's</em>. And faith here is faith <em>in</em> what God does. It is the hand that receives, not the one that performs. Baptists often talk about baptism as \"what I do for the Lord,\" while this verse says it is \"what the Lord does for me.\"",
+   "ask": "Whose operation does Paul say this is, ours or God's?"
+  },
+  {
+   "id": "titus3",
+   "ref": "Titus 3:5–7",
+   "verb": "Gives new birth · saves",
+   "cat": "Regeneration",
+   "key": "\"Not by works… he saved us, by the washing of regeneration\"",
+   "kjv": "<b>Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost</b>; Which he shed on us abundantly through Jesus Christ our Saviour; That being justified by his grace, we should be heirs according to the hope of eternal life.",
+   "point": "This is the strongest single answer to the charge of works. Paul says \"not by works\" and in the same breath says God saved us <em>by the washing of regeneration</em>. If a washing is mentioned in a verse that excludes works, the washing cannot be a work.",
+   "baptist": "\"The washing is the Spirit's work, or the Word's. It isn't water baptism.\"",
+   "answer": "The word for \"washing\" (<em>loutron</em>) is the same word Paul uses in Ephesians 5:26, \"the washing of water by the word.\" Whatever you take it to mean, he has to explain why Paul uses the language of a bath here. And he can't claim it's a work, since Paul has just excluded works. The Lutheran view has no tension in this verse. The Baptist view of baptism as an act of obedience does.",
+   "ask": "If this isn't baptism, what is the \"washing of regeneration\"? And where in Scripture is it described as something other than water and Word?"
+  },
+  {
+   "id": "pet3",
+   "ref": "1 Peter 3:21",
+   "verb": "Saves",
+   "cat": "Saves",
+   "key": "\"baptism doth also now save us\"",
+   "kjv": "The like figure whereunto even <b>baptism doth also now save us</b> (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ.",
+   "point": "The simplest text in the debate. Subject: baptism. Verb: <em>saves</em>. Object: <em>us</em>. Peter then adds what he does <em>not</em> mean (not mere bodily washing), and what he does mean: a clean conscience toward God, by Christ's resurrection.",
+   "baptist": "\"Peter says 'figure,' it's a figure. And he says it's not the washing of the flesh, so it can't be the water.\"",
+   "answer": "The flood is the \"figure\" (type); baptism is what the flood pointed to, the real thing (the Greek is <em>antitypon</em>). So baptism is the fulfillment, not the picture. And the parenthesis is something Lutherans fully agree with: it isn't water as dirt-removal but God's promise by Christ's resurrection. Notice also: Peter says baptism saves <em>now</em>, and he doesn't say it \"pictures\" salvation.",
+   "ask": "Read it with me: what is the subject, what is the verb, who is the object? Can you find any other place in the Bible where \"save\" means \"symbolize\"?"
+  },
+  {
+   "id": "eph5",
+   "ref": "Ephesians 5:25–27",
+   "verb": "Cleanses and sanctifies",
+   "cat": "Forgiveness",
+   "key": "\"cleanse it with the washing of water by the word\"",
+   "kjv": "Christ also loved the church, and gave himself for it; That he might <b>sanctify and cleanse it with the washing of water by the word</b>, That he might present it to himself a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish.",
+   "point": "Christ cleanses His Bride with \"the washing of water by the word.\" Not water alone, but water with the Word and promise. That is the Lutheran definition of baptism in one verse.",
+   "baptist": "\"The 'water' here is the Word itself. It's a figure of speech.\"",
+   "answer": "Note the phrase is \"the washing <em>of water</em> by the word.\" Paul names both. And again, the verb is an action of Christ on the Church. This is also the answer to \"how can water do that?\": it's not water alone, it's the Word with the water (Small Catechism).",
+   "ask": "If \"water\" here only means the Word, why would Paul say both?"
+  }
+ ],
+ "OBJ": [
+  [
+   "\"Lutherans are Catholic-light. You teach salvation by works.\"",
+   "We confess that sinners are justified by grace alone, through faith alone, on account of Christ alone, and that is the first article of the Augsburg Confession's whole teaching. Baptism is not our work. It is God's work on us, which is exactly what Col 2:12 says. The one who makes baptism \"our obedience\" is the one who has put a work in the middle of it. We also reject what Rome adds: merit, purgatory, the sacrifice of the Mass, the papacy, and the idea that sacraments work apart from faith."
+  ],
+  [
+   "\"Salvation is by faith alone (Eph 2:8–9), so baptism can't save.\"",
+   "Agreed on faith alone. But faith always needs something to hold. Romans 10:17 says faith comes by hearing the Word, and no one says that hearing the Word is a \"work.\" Baptism is the Word with water. Titus 3:5 says \"not by works\" and \"by the washing of regeneration\" in the same sentence. \"Faith alone\" and \"baptism saves\" are both in Scripture. So they cannot contradict."
+  ],
+  [
+   "\"What about the thief on the cross?\"",
+   "God is not bound to His means, but He binds <em>us</em> to them. The thief lived and died before Christ's command in Matt 28 and before the resurrection. Nobody says God can't save apart from baptism. We say that where baptism is given, God is giving what He promised there."
+  ],
+  [
+   "\"Cornelius was saved before baptism (Acts 10:44–48).\"",
+   "The Spirit fell while Peter was preaching, so faith came by the Word (Rom 10:17), as Lutherans expect. Then Peter <em>commands</em> that they be baptized (v. 48). If they already had everything, why? Acts 11:14 says Peter spoke \"words, whereby thou and all thy house shall be saved.\" God was making a point to Peter that Gentiles were included, not teaching that baptism is unnecessary."
+  ],
+  [
+   "\"Paul said 'Christ sent me not to baptize' (1 Cor 1:17).\"",
+   "In context Paul is rebuking factions (\"I am of Paul\"). He had still baptized Crispus, Gaius, and the household of Stephanas (vv. 14–16), and in the same letter says \"ye are washed… sanctified… justified\" (6:11). He is not downgrading baptism. He is saying his main task was preaching."
+  ],
+  [
+   "\"Water can't wash away sins. That's superstition.\"",
+   "We agree. It is not the water but the Word and promise of God connected to it. Naaman was healed in the Jordan, not because of the river, but because God's word came with the command (2 Kings 5:10–14). Same with the pool of Siloam (John 9:7). Ask him whether he thinks the <em>words</em> of a sinner's prayer do something, and where that is promised."
+  ],
+  [
+   "\"Baptism is just following Christ's example (Matt 3).\"",
+   "At Jesus' baptism the heavens opened, the Spirit descended, and the Father spoke (Matt 3:16–17). That's God acting. Christ also had no sins to confess and no inward conversion to testify to, so His baptism cannot be the model for a believer's \"testimony.\" Our baptism is not the imitation of His; it's what He commanded in Matt 28."
+  ],
+  [
+   "\"You teach people to trust their baptism instead of Christ.\"",
+   "We trust the promise of Christ that comes <em>in</em> baptism, so we're trusting Christ. A Baptist who doubts must look to his decision, his prayer, or his feelings, all in himself. A Lutheran can say \"I am baptized\" and point to something God did outside of him. This is where the pastoral difference shows up."
+  ],
+  [
+   "\"Your view makes baptism automatic, even for people with no faith.\"",
+   "No. The Small Catechism says baptism gives these gifts \"to all who believe, as the words and promise of God declare.\" The gifts are real and offered, but they must be received by faith. A baptized person who later rejects Christ forfeits them. Daily repentance returns us to our baptism."
+  ]
+ ],
+ "QS": [
+  {
+   "phase": "Define the claim",
+   "qs": [
+    {
+     "q": "When you say baptism is \"a symbol\" or \"an outward expression of an inward work,\" what verse is that from?",
+     "why": "Puts the burden on him from the start. Stay calm and let him look.",
+     "exp": "He'll offer Rom 6, 1 Pet 3:21, Acts 10:47, or Acts 8:36–38.",
+     "fol": "\"Could you read it for me? Where do you see 'symbol' or 'testimony' in it?\""
+    },
+    {
+     "q": "What do you mean by \"saved\"? Saved from what?",
+     "why": "Clarifies terms, so you aren't talking past each other.",
+     "exp": "Saved from hell, from the penalty of sin, forgiven by faith in Christ's finished work.",
+     "fol": "\"Good. Then when Peter says 'baptism doth also now save us,' what does 'save' mean there?\""
+    },
+    {
+     "q": "Do you hold that Scripture means what it plainly says unless there's a good reason to take it figuratively?",
+     "why": "Gets agreement on a hermeneutic before the texts. IFBs almost always say yes.",
+     "exp": "\"Yes, take it literally unless the context demands otherwise.\"",
+     "fol": "\"Then I'd like us to take the baptism verses at face value and see what that gives us.\""
+    }
+   ]
+  },
+  {
+   "phase": "The verbs",
+   "qs": [
+    {
+     "q": "What does the New Testament say baptism <em>does</em>? Can we list the verbs together?",
+     "why": "Gets him to produce the list himself. Use the Verb panel above as your backstop.",
+     "exp": "He may name \"identifies\" or \"pictures,\" which aren't New Testament verbs for baptism.",
+     "fol": "\"Which verse uses that verb? I'll look it up with you.\""
+    },
+    {
+     "q": "1 Pet 3:21: what's the subject, the verb, and the object?",
+     "why": "A plain-grammar rung. Don't argue, just ask.",
+     "exp": "\"Baptism… saves… us.\" Then he'll say \"figure\" or \"not the filth of the flesh.\"",
+     "fol": "\"The flood is the figure. Baptism is the 'like figure,' the fulfillment. Do you think Peter means 'baptism pictures us being saved'?\""
+    },
+    {
+     "q": "Acts 22:16: Saul had believed for three days. When does Ananias say his sins are washed away?",
+     "why": "Presents a case of a believer whose sins remained until baptism.",
+     "exp": "He'll say Saul wasn't really saved until he called on the Lord, and baptism is a picture.",
+     "fol": "\"But Ananias commands him to be baptized and wash away his sins. Where does it say 'as a picture'?\""
+    },
+    {
+     "q": "Titus 3:5: \"Not by works… he saved us by the washing of regeneration.\" What's the washing?",
+     "why": "Makes him explain a bath-word in a \"not by works\" verse.",
+     "exp": "He'll say the Spirit or the Word.",
+     "fol": "\"The same word as Eph 5:26, 'washing of water by the word.' Would that be only the Word, with no water?\""
+    }
+   ]
+  },
+  {
+   "phase": "The works question",
+   "qs": [
+    {
+     "q": "Is baptism something God does for us, or something we do for God?",
+     "why": "The center of the whole module.",
+     "exp": "\"Something we do, in obedience, as testimony.\"",
+     "fol": "\"Col 2:12 calls it 'the operation of God.' How do we square that?\""
+    },
+    {
+     "q": "If baptism is our act of obedience, isn't that a work? And how is that different from what you say we teach?",
+     "why": "Turns the \"works\" charge around gently. Say it as a question, not an accusation.",
+     "exp": "\"It isn't a work for salvation, it's a work after.\"",
+     "fol": "\"Then Titus 3 says the washing is how He saved us. Is that after-the-fact or part of how?\""
+    },
+    {
+     "q": "Where does Scripture tell a sinner to pray a sinner's prayer to be saved?",
+     "why": "Fairness: he asks you for a baptism verse, you ask him for his. Turn it kindly.",
+     "exp": "Rom 10:9, 10:13, Luke 18:13, Rev 3:20.",
+     "fol": "\"Rev 3:20 is written to a church (Laodicea). And Acts 22:16 links 'calling on the name of the Lord' with baptism.\""
+    }
+   ]
+  },
+  {
+   "phase": "History",
+   "qs": [
+    {
+     "q": "Who taught that baptism is merely a symbol before the 1500s?",
+     "why": "Shows that the idea is new. Historians trace it to Zwingli and the radical Reformation.",
+     "exp": "\"The apostles, and the churches through the ages (Landmarkism).\"",
+     "fol": "\"Can you name a writer or church? Even Zwingli kept infant baptism.\""
+    },
+    {
+     "q": "The creed of the early church says \"one baptism for the remission of sins.\" Did the early church get that wrong?",
+     "why": "Invites him to see how far his view has to push back against the church's confession.",
+     "exp": "\"The Bible is the authority, not creeds.\"",
+     "fol": "\"Agreed, Scripture is the authority. And that's why I'm showing you verses. But isn't it striking that the creed's wording is Acts 2:38?\""
+    }
+   ]
+  },
+  {
+   "phase": "Assurance & close",
+   "qs": [
+    {
+     "q": "When you doubt your salvation, what do you look to?",
+     "why": "A pastoral question, asked gently, not as a trap.",
+     "exp": "\"My decision,\" \"my prayer,\" \"my life,\" or \"the Word.\"",
+     "fol": "\"For me it's: God put His name on me in baptism and promised. I didn't do that. He did.\""
+    },
+    {
+     "q": "Would you be willing to read these verses once more without any commentary, and tell me what they say?",
+     "why": "Ends with the text and not an argument.",
+     "exp": "He may agree. This is where the Spirit works through the Word.",
+     "fol": "Thank him, and leave the rest to the Word."
+    }
+   ]
+  }
+ ],
+ "HIST": [
+  [
+   "c. AD 100–150",
+   "Early writings (<em>Shepherd of Hermas</em>, <em>Epistle of Barnabas</em>) speak of baptism as the place where sins are forgiven.",
+   0
+  ],
+  [
+   "c. 155",
+   "Justin Martyr, <em>First Apology</em> 61: baptism described as new birth (regeneration) and illumination.",
+   0
+  ],
+  [
+   "c. 180",
+   "Irenaeus, <em>Against Heresies</em> 2.22.4: says Christ came to save all who are \"born again to God,\" including infants and children. A common early reference to infant baptism.",
+   0
+  ],
+  [
+   "c. 200",
+   "Tertullian, <em>On Baptism</em>: baptism for the remission of sins; in ch. 18 he urges delaying the baptism of little ones. That advice presupposes the church was baptizing them.",
+   0
+  ],
+  [
+   "c. 230–248",
+   "Origen: the church received the tradition from the apostles to baptize infants (<em>Commentary on Romans</em> 5.9).",
+   0
+  ],
+  [
+   "AD 253",
+   "Cyprian and a council of 66 bishops (<em>Epistle</em> 64): infants should be baptized without waiting until the eighth day.",
+   0
+  ],
+  [
+   "AD 381",
+   "Nicene–Constantinopolitan Creed: \"I acknowledge one baptism for the remission of sins.\"",
+   0
+  ],
+  [
+   "1523–25",
+   "Zwingli moves toward understanding baptism as a sign and pledge, yet keeps infant baptism and opposes the Anabaptists.",
+   1
+  ],
+  [
+   "Jan 1525",
+   "Zurich: Conrad Grebel and George Blaurock perform the first adult \"rebaptisms.\" The Anabaptist movement begins.",
+   1
+  ],
+  [
+   "1530",
+   "Augsburg Confession IX: baptism is necessary, grace is offered through it, and children are to be baptized. The Anabaptists are rejected.",
+   0
+  ],
+  [
+   "1609",
+   "John Smyth in Amsterdam: the first English Baptist congregation.",
+   1
+  ]
+ ]
+}

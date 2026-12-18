@@ -1,0 +1,124 @@
+---
+import Module from '../../layouts/Module.astro';
+import VerbGrid from '../../components/VerbGrid.astro';
+import TextCards from '../../components/TextCards.astro';
+import Objections from '../../components/Objections.astro';
+import QuestionLadder from '../../components/QuestionLadder.astro';
+import Timeline from '../../components/Timeline.astro';
+import Flashcards from '../../components/Flashcards.astro';
+import data from '../../data/module1.json';
+const nav = [["case", "The Case"], ["burden", "Burden of Proof"], ["verbs", "What Baptism Does"], ["texts", "Key Texts"], ["objections", "His Objections"], ["questions", "Your Questions"], ["posture", "Concede / Avoid"], ["history", "History"], ["study", "Flashcards"]];
+---
+<Module n={1} title={"Module 1 — Baptism Is God's Work, Not Our Testimony"} kicker={"Conversational Debate Prep · Confessional Lutheran ⇄ Independent Fundamental Baptist"} nav={nav}>
+  <p slot="intro" set:html={"Goal: put the burden on him. Scripture says what baptism <em>does</em>; the \"mere symbol / outward expression\" view has to be found somewhere in the text, and it isn't."} />
+  <Fragment slot="footer">
+  <div class="card">
+    <b class="sans">Sources to have handy (verify wording before quoting):</b>
+    Scripture (KJV). Augsburg Confession IX (Baptism) and XIII (Use of the Sacraments). Apology XIII. Small Catechism IV (Baptism). Large Catechism IV (Baptism). Early church: Justin Martyr, <em>First Apology</em> 61; Irenaeus, <em>Against Heresies</em> 2.22.4; Tertullian, <em>On Baptism</em> 18; Origen, <em>Commentary on Romans</em> 5.9; Cyprian, <em>Epistle</em> 64; Nicene–Constantinopolitan Creed (381).
+  </div>
+</Fragment>
+<section id="case"><div class="wrap">
+  <h2>The Case in Five Lines</h2>
+  <p class="sub">If you only remember one panel, remember this one.</p>
+  <div class="steps">
+    <div class="step"><div><b>Scripture never defines baptism as a symbol or testimony.</b> It tells us what baptism <em>does</em>, and always with God as the one acting.</div></div>
+    <div class="step"><div><b>The verbs are strong and plain:</b> saves, forgives, washes away sins, regenerates, unites us to Christ's death and resurrection, clothes us with Christ.</div></div>
+    <div class="step"><div><b>Direction of action matters.</b> In his view baptism goes <em>from us to God</em> (our obedience, our witness). In Scripture it goes <em>from God to us</em>. That makes his view the "works" view and ours the Gospel view.</div></div>
+    <div class="step"><div><b>Faith receives what baptism gives.</b> Lutherans don't teach salvation by water apart from faith. Faith clings to the promise God attached to the water.</div></div>
+    <div class="step"><div><b>This is the historic Christian confession.</b> "One baptism for the remission of sins" (Nicene Creed). The "mere sign" view arrives in the 1520s.</div></div>
+  </div>
+</div></section>
+<section id="burden"><div class="wrap">
+  <h2>Who Carries the Burden of Proof</h2>
+  <p class="sub">Don't argue defensively about "Catholic light." Ask him to produce the verse for his own claim, then read the verses that say otherwise.</p>
+
+  <div class="flow">
+    <div class="node n1"><h4 class="sans">1 · His claim</h4>"Baptism is only an outward expression of an inward work" (or "just a symbol," "an ordinance of obedience").</div>
+    <div class="arrow">➜</div>
+    <div class="node n2"><h4 class="sans">2 · Your request</h4>"Where does the Bible say that? Chapter and verse where baptism is called a symbol, a testimony, or an expression of faith."</div>
+    <div class="arrow">➜</div>
+    <div class="node n3"><h4 class="sans">3 · The text</h4>Read what the Bible <em>does</em> say, one verse at a time, and ask what the verb is.</div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">The Big Idea: Which Way Does the Arrow Point?</h3>
+  <div class="dir">
+    <div class="side bap">
+      <span class="tag t-red">Baptist framing</span>
+      <div class="row"><div class="pill">Believer</div><div class="arr">━━━━▶</div><div class="pill">God / church</div></div>
+      <ul>
+        <li>"Act of obedience"</li>
+        <li>"Public testimony of my faith"</li>
+        <li>"Follow the Lord in baptism"</li>
+        <li>Something <b>I do</b> after I'm saved</li>
+      </ul>
+    </div>
+    <div class="side scr">
+      <span class="tag t-green">Scripture's framing</span>
+      <div class="row"><div class="pill">God</div><div class="arr">━━━━▶</div><div class="pill">Sinner</div></div>
+      <ul>
+        <li>"He saved us by the washing of regeneration" (Titus 3:5)</li>
+        <li>"Buried with him… through the faith of the operation of God" (Col 2:12)</li>
+        <li>"Arise, and be baptized, and wash away thy sins" (Acts 22:16)</li>
+        <li>Something <b>God does to me</b> by His Word</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px"><b class="sans">Why this answers "you believe in works":</b> if baptism is "my obedience, my testimony, my public step," it is a work. If baptism is God washing, forgiving, and giving His Spirit, it is pure gift, received by faith. He has accidentally put works in the one place the Bible puts grace.</div>
+</div></section>
+<section id="verbs"><div class="wrap">
+  <h2>What the New Testament Says Baptism Does</h2>
+  <p class="sub">Ask him to write his own list of verbs next to these. Then ask which verse has "symbolizes" in it.</p>
+  <VerbGrid verbs={data.VERBS} />
+</div></section>
+<section id="texts"><div class="wrap">
+  <h2>Key Texts: Say, Expect, Answer, Ask</h2>
+  <p class="sub">KJV wording throughout, since an IFB will most likely have a KJV open, and the KJV is every bit as strong as modern translations on these verses. Open a card to see his likely reply and yours.</p>
+  <TextCards texts={data.TEXTS} />
+</div></section>
+<section id="objections"><div class="wrap">
+  <h2>His Likely Objections, with Short Replies</h2>
+  <p class="sub">Brief replies you can say out loud. Keep them conversational.</p>
+  <Objections items={data.OBJ} />
+</div></section>
+<section id="questions"><div class="wrap">
+  <h2>Your Question Ladder</h2>
+  <p class="sub">Ask in order. Each rung narrows him toward the text. Tick them off as you rehearse. Progress saves in this browser.</p>
+  <QuestionLadder phases={data.QS} storageKey="bdp-m1-q" />
+</div></section>
+<section id="posture"><div class="wrap">
+  <h2>Posture: Concede Honestly, Avoid Traps</h2>
+  <p class="sub">Credibility comes from conceding what is true. It also keeps you out of positions the Confessions don't take.</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag t-green">Concede freely</span>
+      <ul class="list yes">
+        <li>We are justified by grace alone through faith alone (Eph 2:8–9). Lutherans say this too.</li>
+        <li>Unbelief damns. Mark 16:16 condemns the one who <em>does not believe</em>, not the one who is unbaptized.</li>
+        <li>God is not bound to His means (thief on the cross, Cornelius). He binds <em>us</em> to them.</li>
+        <li>Water alone does nothing. Baptism is God's Word and promise connected to water.</li>
+        <li>A baptized person who rejects Christ is not saved by having been baptized.</li>
+        <li>Lutherans reject Rome's errors: merit, purgatory, the sacrifice of the Mass, papal authority, <em>ex opere operato</em> apart from faith (Apology XIII).</li>
+      </ul></div>
+    <div class="card"><span class="tag t-red">Avoid</span>
+      <ul class="list no">
+        <li>Saying the unbaptized are all lost. The Confessions don't say that.</li>
+        <li>Resting the case on Mark 16:9–20 alone. Concede the manuscript question; John 3, Acts 2, Acts 22, Titus 3, and 1 Pet 3 carry the weight.</li>
+        <li>Overclaiming Greek. Say "eis is routinely 'into/for'" and not "it can never mean 'because of.'"</li>
+        <li>Letting him turn it into a debate about Rome. Keep returning: "What does <em>this verse</em> say?"</li>
+        <li>Quoting patristic sources from memory. Look the passage up first.</li>
+        <li>"Winning." The goal is to get him reading the text with fresh eyes, and the Gospel is the point.</li>
+      </ul></div>
+  </div>
+</div></section>
+<section id="history"><div class="wrap">
+  <h2>History: Who Said What, and When</h2>
+  <p class="sub">Use this to show the "symbol only" view is a latecomer. Dates are approximate. Verify any citation before quoting it in the room.</p>
+  <Timeline items={data.HIST} />
+  <div class="card" style="margin-top:12px"><b class="sans">If he says "Baptists have existed since John the Baptist" (Landmarkism / <em>Trail of Blood</em>):</b> ask for a documented chain of churches holding believer-only, symbol-only baptism before the 1500s. Most historians find none. Several groups often named as ancestors practiced infant baptism. Check specifics before you cite them.</div>
+</div></section>
+<section id="study"><div class="wrap">
+  <h2>Flashcards</h2>
+  <p class="sub">Front: the reference. Back: what it says baptism does. Click the card or press Space to flip. Use ← → to move.</p>
+  <Flashcards texts={data.TEXTS} prefix="Baptism: " hint="What does baptism do here?" />
+</div>
+</section>
+</Module>

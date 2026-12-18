@@ -1,0 +1,7 @@
+---
+const { verbs } = Astro.props as { verbs: [string, string][] };
+---
+<div class="grid g3">
+  {verbs.map((v) => <div class="verb"><p class="v">{v[0]}</p><div class="r">{v[1]}</div></div>)}
+  <div class="verb no"><p class="v">Symbolizes?</p><div class="r">Chapter and verse, please</div></div>
+</div>

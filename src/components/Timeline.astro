@@ -1,0 +1,6 @@
+---
+const { items } = Astro.props as { items: [string, string, number][] };
+---
+<div class="tl">
+  {items.map((h) => <div class:list={['ev', { mod: !!h[2] }]}><div class="yr">{h[0]}</div><div set:html={h[1]} /></div>)}
+</div>

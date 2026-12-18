@@ -1,0 +1,173 @@
+---
+import Module from '../../layouts/Module.astro';
+import VerbGrid from '../../components/VerbGrid.astro';
+import TextCards from '../../components/TextCards.astro';
+import Objections from '../../components/Objections.astro';
+import QuestionLadder from '../../components/QuestionLadder.astro';
+import Timeline from '../../components/Timeline.astro';
+import Flashcards from '../../components/Flashcards.astro';
+import data from '../../data/module5.json';
+const nav = [["case", "The Case"], ["burden", "Burden of Proof"], ["inward", "Assurance Problem"], ["notarm", "Not Arminian"], ["texts", "Key Texts"], ["objections", "His Objections"], ["questions", "Your Questions"], ["posture", "Concede / Avoid"], ["history", "History"], ["study", "Flashcards"]];
+---
+<Module n={5} title={"Module 5 — Apostasy: \"Take Heed Lest He Fall\""} kicker={"Conversational Debate Prep · Confessional Lutheran ⇄ Independent Fundamental Baptist"} nav={nav}>
+  <p slot="intro" set:html={"Goal: not to win a fight over Calvin and Arminius, but to show that \"once saved, always saved\" (OSAS) and \"he was never truly saved\" (the Reformed answer, perseverance of the saints or POS) both turn a worried person back to himself. Scripture warns real believers, promises real preservation, and puts assurance outside you, in Christ's promise given to you in Word, Baptism, Supper and Absolution. This module ties Modules 1–4 together."} />
+  <Fragment slot="footer">
+  <div class="card">
+    <b class="sans">Sources to have handy (verify wording before quoting):</b>
+    Scripture (KJV). Augsburg Confession XII (Repentance; it condemns those who deny that the justified can lose the Holy Spirit, and the Novatians) and XX; Apology XII; Formula of Concord, Epitome and Solid Declaration II (free will), IV (good works) and XI (election). Small Catechism: Third Article; Lord's Prayer, Sixth Petition. Luther's comments on David's fall and Psalm 51 (see FC SD IV). Calvin, <em>Institutes</em> 3.2.10–12 (temporary faith) and 3.24. Canons of Dort, Head 5. Westminster Confession 17–18. Second London Baptist Confession (1689), chapter 17. Augustine, <em>On the Gift of Perseverance</em>. Cyprian, <em>On the Lapsed</em>. Council of Trent, Session 6, canons 13–16 and 23. Council of Nicaea, canons 11–12.
+  </div>
+</Fragment>
+<section id="case"><div class="wrap">
+  <h2>The Case in Five Lines</h2>
+  <p class="sub">If you only remember one panel, remember this one. Start by letting him say exactly what he believes. The question that carries the module is the last one: "How do you know you're saved?"</p>
+  <div class="steps">
+    <div class="step"><div><b>Make him state it first.</b> OSAS is not one position. Some IFB say a believer can never be lost no matter what he does. Many add that God will chasten him (Heb 12:6–8). Some say a true believer will always bear some fruit, which is close to the Reformed view. Don't argue against the "kill his whole family and still go to heaven" caricature unless he says it.</div></div>
+    <div class="step"><div><b>Scripture warns believers.</b> Jesus: some "for a while believe, and in time of temptation fall away" (Luke 8:13). Paul: "let him that thinketh he standeth take heed lest he fall" (1 Cor 10:12). Hebrews 6 and 10, John 15, Rom 11:22, Gal 5:4, 1 Tim 1:19. Ask what the warnings are for if they can never happen.</div></div>
+    <div class="step"><div><b>"Never truly saved" doesn't fix it.</b> If a person who believed with joy, was baptized, served and prayed can turn out to have been "never saved," then the only proof I'm saved is that I haven't walked away yet. That is looking at myself. The pastoral cost is the same for OSAS, which rests on a decision I made in the past.</div></div>
+    <div class="step"><div><b>Our answer is outside you.</b> Christ keeps His own through the means He gave: "kept by the power of God through faith" (1 Pet 1:5). When I'm in doubt I look at what was said to me. I was baptized, I'm absolved, and the body and blood were given and shed "for you." The warnings are for the secure, and the promises are for the terrified.</div></div>
+    <div class="step"><div><b>Not Arminian, not works.</b> We don't say you keep yourself saved or lose it by a sin. You fall by unbelief and impenitence: by giving up the gift. Gal 5:4 says you fall from grace by trusting the law, which is the opposite of works-righteousness.</div></div>
+  </div>
+</div></section>
+<section id="burden"><div class="wrap">
+  <h2>Who Carries the Burden of Proof</h2>
+  <p class="sub">Here the burden falls on him in an unusual way: he has to explain the warnings and the "never truly saved" move, and then tell you what you should rest your assurance on.</p>
+
+  <div class="flow">
+    <div class="node n1"><h4 class="sans">1 · His claim</h4>"A saved person can never be lost. If he falls away, he was never saved. You Lutherans have no assurance."</div>
+    <div class="arrow">➜</div>
+    <div class="node n2"><h4 class="sans">2 · Your request</h4>"What do Heb 6:4–6 and 10:26–31 and John 15:6 warn about? And how do <em>you</em> know you're one of the saved, as opposed to someone who 'for a while believes'?"</div>
+    <div class="arrow">➜</div>
+    <div class="node n3"><h4 class="sans">3 · The text</h4>Luke 8:13 → John 15 → Rom 11 → 1 Cor 10 → Heb 6 and 10 → Gal 5:4. Then his texts: John 10, Rom 8, Phil 1:6. Then ask where his assurance comes from.</div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">Where Everybody Stands</h3>
+  <p class="sub" style="margin-top:-4px">Use this to show him there's a range. His position is a younger and more extreme one than he may realize. All dates and confessional citations should be verified.</p>
+  <div class="grid g2">
+    <div class="card fcard3"><h4>Rome</h4>A baptized believer can lose grace by mortal sin and regain it through penance. Trent taught that no one can know with the certainty of faith that he has obtained grace (Trent 6; verify). Assurance is hard to come by.</div>
+    <div class="card fcard3"><h4>Lutheran</h4>A believer can fall by willfully rejecting the faith or by living impenitently against conscience. He can be restored by repentance and absolution. He is certain of Christ's promise to him now, and prays to be kept. Faith and its keeping are God's work through the means (AC XII; FC XI; verify).</div>
+    <div class="card fcard3"><h4>Reformed (POS)</h4>The elect persevere, and those who fall away were never truly saved (Westminster 17; Canons of Dort, Head 5; verify). Assurance is possible, but the confessions point to marks of grace and the Spirit's witness (WCF 18; verify). Calvin allows that the non-elect may have "temporary faith" (<em>Institutes</em> 3.2.11; verify).</div>
+    <div class="card fcard3"><h4>Arminian / Wesleyan</h4>A believer can fall by sinning or by giving up faith, and can be restored. Salvation begins in a free decision aided by grace. Assurance is current, not guaranteed for the future.</div>
+    <div class="card fcard3"><h4>IFB (OSAS)</h4>"Eternal security": nothing a saved person does can cost him heaven. Common supports: John 10:28; Rom 8:38–39; Eph 1:13–14; Phil 1:6; 2 Tim 2:13; 1 John 5:13. Many are non-Calvinist on election, and teach the decision is free but cannot be undone. Many add chastening and loss of rewards.</div>
+    <div class="card fcard3"><h4>Pin him down</h4>Ask which of these fits him: (a) a true believer will keep believing, or (b) a true believer could stop believing and still be saved? (a) is POS, and his "never truly saved" answer comes with it. (b) is the stronger OSAS, and he has to reckon with every warning.</div>
+  </div>
+</div></section>
+<section id="inward"><div class="wrap">
+  <h2>The Assurance Problem: Both Roads Lead Inward</h2>
+  <p class="sub">This is your most pastoral argument. Say it gently, as a real worry that any believer has, not as a trap.</p>
+
+  <div class="dir">
+    <div class="side bap">
+      <span class="tag t-red">OSAS: look back</span>
+      <div class="row"><div class="pill">My decision</div><div class="arr">➜</div><div class="pill">Was it real?</div><div class="arr">➜</div><div class="pill">me</div></div>
+      <ul><li>Assurance rests on a prayer, a date, an aisle walked.</li><li>"Was I sincere enough that day?"</li><li>Doesn't equip him against the person who prayed the prayer and lives like the devil.</li></ul>
+    </div>
+    <div class="side bap">
+      <span class="tag t-red">POS: look ahead</span>
+      <div class="row"><div class="pill">My perseverance</div><div class="arr">➜</div><div class="pill">Will I last?</div><div class="arr">➜</div><div class="pill">me</div></div>
+      <ul><li>Only the person who endures was "truly" saved.</li><li>Fruit and faithfulness are evidence of election.</li><li>The one who falls shows he never had it. Nobody can be sure until death.</li></ul>
+    </div>
+  </div>
+  <div class="dir">
+    <div class="side scr">
+      <span class="tag t-green">What Scripture gives</span>
+      <div class="row"><div class="pill">Christ's promise</div><div class="arr">➜</div><div class="pill">spoken and given to me</div><div class="arr">➜</div><div class="pill">I believe it</div></div>
+      <ul><li>Baptized: "as many of you as have been baptized into Christ have put on Christ" (Gal 3:27).</li><li>Absolved: "whose soever sins ye remit" (John 20:23).</li><li>Fed: "given and shed for you for the remission of sins" (Matt 26:28).</li></ul>
+    </div>
+    <div class="side scr">
+      <span class="tag t-green">The result</span>
+      <p style="margin:8px 0 0">My comfort doesn't depend on how I feel today, how fruitful I've been, or whether my faith was sincere enough on a given date. It depends on who is doing the promising and where He put the promise.</p>
+      <ul><li>When my faith is weak, I don't stare at my faith. I go back to the promise.</li><li>Christ is the object of faith. Faith is the hand that holds Him.</li></ul>
+    </div>
+  </div>
+
+  <h3 class="sans" style="margin:26px 0 10px;color:var(--navy)">The Pious Neighbor Test</h3>
+  <div class="thread">
+    <div class="th"><div class="ref">Step 1</div><h4>Picture him</h4>A man in your church who prays more, gives more, and serves more than you do. He seems far ahead of you.</div>
+    <div class="th"><div class="ref">Step 2</div><h4>He walks away</h4>Years later he renounces Christ. This really happens.</div>
+    <div class="th"><div class="ref">Step 3</div><h4>"Never truly saved"</h4>The Reformed answer says he never had real faith, however it looked. (Luke 8:13 and 1 John 2:19 are the usual texts.)</div>
+    <div class="th"><div class="ref">Step 4</div><h4>Then what's your proof?</h4>If joy, zeal, fruit, and years of faithful service didn't show he was saved, what do <em>you</em> have that he lacked? The honest answer: you haven't fallen yet.</div>
+    <div class="th"><div class="ref">Step 5</div><h4>Calvin saw it</h4>Calvin allowed that the non-elect may taste, believe for a time, and even have joy (<em>Institutes</em> 3.2.10–12; verify). The experience can't tell them apart.</div>
+    <div class="th gap"><div class="ref">The only way out</div><h4>Look away from yourself</h4>Christ's promise to <em>me</em>, spoken in His own appointed means, can't be proved or disproved by how I look or compare. That is what Modules 1–4 gave you.</div>
+  </div>
+  <div class="note"><b class="sans">Say it as a worry, not a gotcha.</b> "I've never been able to find the answer to this: if someone better than me can turn out never to have been saved, how would I know?" Let him answer. The usual answer, "I trust Christ, not my works," is exactly right, and then you ask where Christ's promise gets said to him.</div>
+</div></section>
+<section id="notarm"><div class="wrap">
+  <h2>Not Arminian, and Not "Works"</h2>
+  <p class="sub">He'll say that if a believer can fall, you've made salvation depend on you. Walk through these four lines.</p>
+
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">The charge</span><p style="margin:8px 0 0">"If you can lose it, you must keep it by your own effort. That's salvation by works."</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">Believers "are kept by the power of God through faith unto salvation" (1 Pet 1:5). God keeps, through the Word and sacraments. We pray "Lead us not into temptation" because we can't keep ourselves (Small Catechism, Lord's Prayer, Sixth Petition; verify).</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">The charge</span><p style="margin:8px 0 0">"So one sin and you're out?"</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">No. A Christian sins daily and is forgiven daily. Faith is lost by willful unbelief or by living impenitently against conscience, not by each fall (1 John 1:7–9; Formula of Concord, Solid Declaration IV, on good works; verify).</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">The charge</span><p style="margin:8px 0 0">"You make faith your decision. Arminians do that."</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">Faith itself is God's gift (Eph 2:8–9; 1 Cor 12:3). "I believe that I cannot by my own reason or strength believe in Jesus Christ… but the Holy Ghost has called me by the Gospel" (Small Catechism, Third Article). The fall is man's, and the standing is God's. The Bible says no more than "ye would not" (Matt 23:37), and Lutherans don't claim to explain beyond it (FC XI; verify).</p></div>
+  </div>
+  <div class="dir">
+    <div class="side navy"><span class="tag t-navy">The charge</span><p style="margin:8px 0 0">"This leaves people with no assurance."</p></div>
+    <div class="side gld"><span class="tag t-gold">We confess</span><p style="margin:8px 0 0">Assurance rests on the promise, which is certain. It doesn't rest on my certainty about my own staying power. The Word says to the fearful "fear not," and to the careless "take heed." Law for the secure, Gospel for the terrified: both are Scripture, and we use each where it belongs.</p></div>
+  </div>
+  <div class="note"><b class="sans">Turn the question around.</b> Many IFB teach that a person is saved by a free decision. Ask: "If the decision at the start is mine, why isn't it mine at the end? And if God does the whole thing at the start, why would He be less faithful at the end?" We say it's God's work from start to finish, and Scripture warns that one can resist it. The OSAS view is the one that has the beginning in human hands and the end in God's.</div>
+</div></section>
+<section id="texts"><div class="wrap">
+  <h2>Key Texts: Say, Expect, Answer, Ask</h2>
+  <p class="sub">KJV throughout. The first ten are the warnings; the next five are his security texts; the last is ours. Open a card to see his likely reply and yours. Hebrews 6 and 10, Luke 8, and John 10 are the cards to read twice.</p>
+  <TextCards texts={data.TEXTS} />
+</div></section>
+<section id="objections"><div class="wrap">
+  <h2>His Likely Objections, with Short Replies</h2>
+  <p class="sub">Keep these conversational. Concede what's true first. Several of his texts are good ones.</p>
+  <Objections items={data.OBJ} />
+</div></section>
+<section id="questions"><div class="wrap">
+  <h2>Your Question Ladder</h2>
+  <p class="sub">Ask in order. Tick them off as you rehearse. Progress saves in this browser.</p>
+  <QuestionLadder phases={data.QS} storageKey="bdp-m5-q" />
+</div></section>
+<section id="posture"><div class="wrap">
+  <h2>Posture: Concede Honestly, Avoid Traps</h2>
+  <p class="sub">This is the most emotional topic of the five. It touches a person's confidence before God. Be gentle and honest, and don't score points on someone's fear.</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag t-green">Concede freely</span>
+      <ul class="list yes">
+        <li>God preserves His people. John 10:28, Phil 1:6 and Rom 8 are real promises, and we hold them gladly.</li>
+        <li>A believer who sins, even grievously, is not automatically lost. Peter denied Christ, and David committed adultery and murder, and both were restored.</li>
+        <li>Many IFB aren't careless about sin. Most teach chastening and a serious call to holiness.</li>
+        <li>Some of the warning texts are debated. Heb 6, 2 Pet 2:20–22 and 1 Cor 9:27 have serious readings other than ours. Use the cumulative case.</li>
+        <li>Your strongest passages are Luke 8:13, John 15:1–6, Rom 11:20–22 and Gal 5:4. These lean on plain sentences, not on technical Greek.</li>
+        <li>We can't explain why one falls and another stands. Don't pretend to. Scripture says "ye would not" and stops.</li>
+        <li>Assurance is real. 1 John 5:13 is a good verse and we agree with it.</li>
+        <li>Rewards texts exist (1 Cor 3:12–15). Not every warning is about hell.</li>
+      </ul></div>
+    <div class="card"><span class="tag t-red">Avoid</span>
+      <ul class="list no">
+        <li>Telling him he's unsaved, or that his sincere faith in Christ doesn't count. His faith in Christ is not the issue.</li>
+        <li>Saying a Christian loses salvation by committing a sin, or that you must be sinless to be safe.</li>
+        <li>Using the "kill his family and still go to heaven" line unless he says it first. Ask the question and let him answer.</li>
+        <li>Claiming Luther or the Confessions say more than they do. Verify each quote (AC XII, FC XI, SD IV) before using it.</li>
+        <li>Claiming Baptists' ancestors held your view, or that Anabaptists are the same as Baptists. The lines of descent are debated.</li>
+        <li>Pulling the Calvinism-vs-Arminianism debate into the room. It's a trap. Keep it about the texts and the assurance question.</li>
+        <li>Using the Judas example as proof. Jesus knew Judas from the start (John 6:64), so it is not a typical case.</li>
+        <li>Treating the Greek of <i>adokimos</i> (1 Cor 9:27) or <i>parapesontas</i> (Heb 6:6) as decisive. Both are disputed.</li>
+      </ul></div>
+  </div>
+  <div class="note"><b class="sans">Law for the secure, Gospel for the terrified.</b> The same Bible gives warnings and promises, and a good pastor uses each on the right person. OSAS preaches comfort to the careless man who needs a warning. The POS approach hands the tormented man a test to pass when he needs a promise. Say this plainly and without mockery.</div>
+  <div class="note"><b class="sans">The "kill his family" question, asked fairly:</b> "Can a person who professes Christ, murders someone, rejects Christ, and never repents or believes again be saved?" Let him answer in his own words. Then show him 1 John 3:15 ("no murderer hath eternal life abiding in him"), 1 Cor 6:9–11, and Gal 5:19–21. Notice that 1 Cor 6:11 says "such were some of you: but ye are washed." That's Module 1.</div>
+</div></section>
+<section id="history"><div class="wrap">
+  <h2>History: Who Said What, and When</h2>
+  <p class="sub">The point is not to rest on tradition. It is that the church always took the warnings seriously and offered a way back to those who fell, and that OSAS in its strong form is a recent development. Dates are approximate. Verify before quoting.</p>
+  <Timeline items={data.HIST} />
+  <div class="card" style="margin-top:12px"><b class="sans">If he says "The Baptists have always taught eternal security":</b> ask whether the historic Baptist confessions teach that a believer who stops believing is still saved, or that true believers persevere. The Second London Confession (1689), chapter 17, teaches the perseverance of the saints, which is the Reformed view (verify). Eternal security with no perseverance condition is a different and later claim. Ask him where he first met it, and who taught it before the 1800s.</div>
+</div></section>
+<section id="study"><div class="wrap">
+  <h2>Flashcards</h2>
+  <p class="sub">Front: the reference. Back: the key words. Click the card or press Space to flip. Use ← → to move.</p>
+  <Flashcards texts={data.TEXTS} prefix="" hint="What does this say about falling or keeping?" />
+</div>
+</section>
+</Module>

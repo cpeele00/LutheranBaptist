@@ -1,0 +1,40 @@
+---
+interface T { id: string; ref: string; verb: string; cat: string; key: string; kjv: string; point: string; baptist: string; answer: string; ask: string }
+const { texts } = Astro.props as { texts: T[] };
+const cats = ['All', ...new Set(texts.map((t) => t.cat))];
+---
+<div id="textwrap">
+  <div class="filters" id="filters">
+    {cats.map((c, i) => <button class:list={{ on: i === 0 }} data-c={c}>{c}</button>)}
+    <button data-act="open">Expand all</button>
+    <button data-act="close">Collapse all</button>
+  </div>
+  <div id="textlist">
+    {texts.map((t) => (
+      <details data-cat={t.cat}>
+        <summary><span>{t.ref}</span><span class="tag t-green">{t.verb}</span><span class="what" set:html={t.key} /></summary>
+        <div class="body">
+          <blockquote set:html={t.kjv} />
+          <p><b class="sans">Point:</b> <Fragment set:html={t.point} /></p>
+          <div class="cols">
+            <div class="box b"><h5>He'll say</h5><p set:html={t.baptist} /></div>
+            <div class="box a"><h5>You say</h5><p set:html={t.answer} /></div>
+            <div class="box q"><h5>Ask him</h5><p set:html={t.ask} /></div>
+          </div>
+        </div>
+      </details>
+    ))}
+  </div>
+</div>
+
+<script>
+  const root = document.getElementById('textwrap')!;
+  const items = () => [...root.querySelectorAll<HTMLDetailsElement>('#textlist details')];
+  root.querySelector('#filters')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('button');
+    if (!b) return;
+    if (b.dataset.act) { items().forEach((d) => { if (!d.hidden) d.open = b.dataset.act === 'open'; }); return; }
+    root.querySelectorAll('#filters button[data-c]').forEach((x) => x.classList.toggle('on', x === b));
+    items().forEach((d) => { d.hidden = b.dataset.c !== 'All' && d.dataset.cat !== b.dataset.c; });
+  });
+</script>
